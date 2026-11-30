@@ -1,0 +1,71 @@
+{
+  "excluded_from_timed_rounds": true,
+  "results": [
+    {
+      "arm": "reference_union_native_reuse",
+      "block": 0,
+      "consumed": 576,
+      "device": {
+        "name": "NVIDIA H100 80GB HBM3",
+        "type": "cuda"
+      },
+      "digest": "e0d6decfe206ecc0dcf0d565c7a015020c7a353881923a0ceed3745e9570eeb6",
+      "horizon": "short320",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "measured_window_s": 0.472526576,
+      "num_workers": 8,
+      "position": 1,
+      "prefixes": {
+        "256": "3024ff0ae6941265e94eb59a41f32ba815add9ff7265c87b65f31956c30556d8",
+        "32": "03cb9d43ebb4b1a0966bc8325e1da01a18e3b01d19b0bc2a55b437f8aef3a66b",
+        "576": "e0d6decfe206ecc0dcf0d565c7a015020c7a353881923a0ceed3745e9570eeb6"
+      },
+      "report": "r0_short320_reference_union_native_reuse/report.json",
+      "seconds": 11.079423395
+    },
+    {
+      "arm": "reference_union_native_mixed",
+      "block": 0,
+      "consumed": 576,
+      "device": {
+        "name": "NVIDIA H100 80GB HBM3",
+        "type": "cuda"
+      },
+      "digest": "e0d6decfe206ecc0dcf0d565c7a015020c7a353881923a0ceed3745e9570eeb6",
+      "horizon": "short320",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "measured_window_s": 0.49995087,
+      "num_workers": 8,
+      "position": 2,
+      "prefixes": {
+        "256": "3024ff0ae6941265e94eb59a41f32ba815add9ff7265c87b65f31956c30556d8",
+        "32": "03cb9d43ebb4b1a0966bc8325e1da01a18e3b01d19b0bc2a55b437f8aef3a66b",
+        "576": "e0d6decfe206ecc0dcf0d565c7a015020c7a353881923a0ceed3745e9570eeb6"
+      },
+      "report": "r0_short320_reference_union_native_mixed/report.json",
+      "seconds": 10.827985192
+    },
+    {
+      "arm": "reference_union_compiled",
+      "block": 0,
+      "consumed": 576,
+      "device": {
+        "name": "NVIDIA H100 80GB HBM3",
+        "type": "cuda"
+      },
+      "digest": "e0d6decfe206ecc0dcf0d565c7a015020c7a353881923a0ceed3745e9570eeb6",
+      "horizon": "short320",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "measured_window_s": 0.5342579,
+      "num_workers": 8,
+      "position": 3,
+      "prefixes": {
+        "256": "3024ff0ae6941265e94eb59a41f32ba815add9ff7265c87b65f31956c30556d8",
+        "32": "03cb9d43ebb4b1a0966bc8325e1da01a18e3b01d19b0bc2a55b437f8aef3a66b",
+        "576": "e0d6decfe206ecc0dcf0d565c7a015020c7a353881923a0ceed3745e9570eeb6"
+      },
+      "report": "r0_short320_reference_union_compiled/report.json",
+      "seconds": 12.431973347
+    }
+  ]
+}

@@ -1,12 +1,40 @@
-# SEAL-style link prediction: artifact v0.8.0
+# SEAL-style link prediction: artifact v0.9.0
 
-Research artifact for **Execution Costs and Sampling Semantics in SEAL-Style Link Prediction**.
+Research artifact for **The Cost of a Small Subgraph: Execution and Sampling in SEAL-Style Link Prediction**.
 
 Maksim Utushkin, Renat Aminov and Alexander D’yakonov — AI VK, Moscow, Russia. Corresponding author: Maksim Utushkin.
 
 This study separates the cost of executing a fixed local-graph query from the effect of changing its sampler. It examines global versus local lookup work, state lifetime, representation memory, and sampled-ranking sensitivity on public Friendster and strict-clean Citation2. The PENCIL bridge checks a richer graph-input contract with a frozen random model.
 
-This v0.8.0 revision adds 36 matched eight-worker application lifetimes on full Friendster and strict-clean Citation2 (E26). Compiled beats native with fresh file-backed conversion in all twelve paired comparisons; native reusing an externally prepared read-only CSR beats compiled in all twelve. The paired-median compiled/native-reuse ratios range from 1.073 to 1.106 across graph/horizon cells. These are fixed-workload, retained-cache measurements, with separate cross-host CPU staging and no native memory-peak claim. Six raw block audits and two separate aggregates reproduce byte for byte using the Python standard library, tested on 3.12.10 and 3.13.12. E25's earlier 24 Friendster W1/W8 applications remain separate; all prior evidence and the six v0.5.0 companion assets retain their bytes and URLs.
+## Reading the sampler’s compact graph directly
+
+The v0.9.0 supplement compares our persistent C++ operator on two graph layouts. One opens a prepared 64-bit adjacency. The other reads 32-bit neighbor identifiers and 64-bit row starts directly from the sampler’s files. Both retain the same worker-private lookup. The release contains 128 fixed ordered vertex sets per graph, 36 timed DGCNN applications and 18 separately recorded qualification launches.
+
+Application wall time is measured from process launch through returned wait. Each column below gives the median elapsed seconds over three allocations. All paths run the same DGCNN input stream with eight newly spawned workers.
+
+| Graph | Measured graphs | Compiled local (s) | Prepared native64 (s) | Direct compact (s) |
+|---|---:|---:|---:|---:|
+| Friendster | 320 | 15.03 | 14.93 | 14.63 |
+| Friendster | 6,400 | 50.48 | 46.41 | 46.02 |
+| Citation2 | 320 | 11.43 | 10.93 | 10.83 |
+| Citation2 | 6,400 | 19.14 | 17.79 | 17.39 |
+
+Direct compact induction finished sooner than compiled local in 12 of 12 allocation-paired applications and sooner than prepared native64 in 10 of 12. The direct path uses the sampler’s existing graph arrays, avoiding 29.42 GB of additional adjacency on Friendster and 509.05 MB on Citation2. Both native paths retain the same private lookup per worker. These are logical array sizes. The three allocations used 2 physical nodes and 2 distinct GPUs.
+
+In the separate warm CPU comparison on 128 fixed vertex sets per graph, direct compact took 6.5% longer for edge construction on Friendster and 2.2% longer on Citation2. These percentages compare sums of case-wise median times over four repetitions. Full-application rankings include sampling, model execution, worker startup and shutdown.
+
+Download the [E27 source and recorded measurements](https://github.com/makut/link-prediction-execution-costs-artifact/releases/download/v0.9.0/e27_mixed_native_v0.9.0.tgz). SHA256 `08f2d1f3a8251f23233c0106357b809a4a5da401a29ca49a3dee29845409bae0`. To verify the package in a fresh directory, run the following commands with Python 3.10 or later. The recorded-data check uses the standard library and requires no graph downloads or GPU.
+
+```sh
+tar -xzf e27_mixed_native_v0.9.0.tgz
+python3 -B e27/verify_extension.py
+```
+
+The [E27 source and instructions](artifact/extensions/e27/README.md) also describe how to generate fresh measurements. Earlier graph-preparation recipes, ranking experiments and lifecycle comparisons remain available in the [v0.8.0 base release](https://github.com/makut/link-prediction-execution-costs-artifact/releases/tag/v0.8.0).
+
+## Base release through v0.8.0
+
+The v0.8.0 release reports 36 matched eight-worker application lifetimes on full Friendster and strict-clean Citation2 (E26). Compiled beats native with fresh file-backed conversion in all twelve paired comparisons; native reusing an externally prepared read-only CSR beats compiled in all twelve. The paired-median compiled/native-reuse ratios range from 1.073 to 1.106 across graph/horizon cells. These are fixed-workload, retained-cache measurements, with separate cross-host CPU staging and no native memory-peak claim. Six raw block audits and two separate aggregates reproduce byte for byte using the Python standard library, tested on 3.12.10 and 3.13.12. E25's earlier 24 Friendster W1/W8 applications remain separate; all prior evidence and the six v0.5.0 companion assets retain their bytes and URLs.
 
 ## Download the code
 

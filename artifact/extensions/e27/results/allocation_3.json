@@ -1,0 +1,13 @@
+{
+  "allocation": "allocation-3",
+  "block": 3,
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8480+",
+  "gpu_memory": "81559 MiB",
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "image_sha256": [
+    "2c0d776d47eb7d3b763f5a42c70d51bff2ba6b1f9cb1f01b4adbad76b658cbb1"
+  ],
+  "physical_gpu": "physical-gpu-2",
+  "physical_node": "physical-node-2",
+  "start_utc": "2026-11-30T08:44:58Z"
+}

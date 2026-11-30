@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Research artifact; own code MIT. See the external asset catalog for exact evidence files."
-title: "Execution Costs and Sampling Semantics in SEAL-Style Link Prediction"
+title: "The Cost of a Small Subgraph: Execution and Sampling in SEAL-Style Link Prediction"
 type: software
 license: MIT
 authors:
@@ -21,5 +21,5 @@ contact:
     given-names: Maksim
     affiliation: AI VK, Moscow, Russia
     email: mak.utushkin@gmail.com
-version: 0.8.0
-date-released: 2026-11-27
+version: 0.9.0
+date-released: 2026-11-30

@@ -1,14 +1,23 @@
 {
-  "version": "0.8.0",
-  "source_archive_sha256": "92bab6a91a2523eb6f5e1d35485ea0634a2234d601cbb93620462b65be9a716e",
+  "version": "0.9.0",
+  "base_release": "v0.8.0",
+  "base_catalog": "https://github.com/makut/link-prediction-execution-costs-artifact/blob/v0.8.0/ASSET_CATALOG.json",
   "files": [
+    {
+      "release_filename": "e27_mixed_native_v0.9.0.tgz",
+      "bytes": 1291189,
+      "sha256": "08f2d1f3a8251f23233c0106357b809a4a5da401a29ca49a3dee29845409bae0",
+      "download_url": "https://github.com/makut/link-prediction-execution-costs-artifact/releases/download/v0.9.0/e27_mixed_native_v0.9.0.tgz",
+      "release_tag": "v0.9.0",
+      "role": "Mixed-width native comparison: E27 source, anonymized operator and application records, and offline verifier."
+    },
     {
       "release_filename": "lpp_vldb_artifact_v0.8.0.tgz",
       "bytes": 100349888,
       "sha256": "92bab6a91a2523eb6f5e1d35485ea0634a2234d601cbb93620462b65be9a716e",
       "download_url": "https://github.com/makut/link-prediction-execution-costs-artifact/releases/download/v0.8.0/lpp_vldb_artifact_v0.8.0.tgz",
       "release_tag": "v0.8.0",
-      "role": "Current code, E22/E23/E25/E26 recorded evidence, E24 analysis, prepared-reuse timing figure and byte-identical offline entrypoints"
+      "role": "Base code and recorded results through E26; frozen v0.8.0 archive."
     },
     {
       "release_filename": "lpp_public_quality_evidence_v1.tgz",
@@ -59,21 +68,9 @@
       "bytes_reused_unchanged": true
     }
   ],
-  "total_bytes": 625509550,
-  "graphs_included": false,
-  "code_archive_members": 1431,
-  "source_archive_prefix": "artifact/",
+  "source_archive_sha256": "08f2d1f3a8251f23233c0106357b809a4a5da401a29ca49a3dee29845409bae0",
+  "source_archive_scope": "Incremental E27 code and recorded results; the complete base through E26 is the v0.8.0 asset.",
+  "base_archive_sha256": "92bab6a91a2523eb6f5e1d35485ea0634a2234d601cbb93620462b65be9a716e",
   "companion_assets_reuploaded": false,
-  "local_source_archive_verification": "verification/V0_8_LOCAL_ARCHIVE_VERIFICATION.json",
-  "previous_catalog": "verification/lineage_v0_7/ASSET_CATALOG.json",
-  "artifact_tree_git_object": "738050227dd75f0bb5df08e941a100162b01b321",
-  "global_artifact_manifest": {
-    "bytes": 264294,
-    "sha256": "f01f6c576fd8134286e2fdf9c1a28885f635ac8cd6dc6906f4fe955c2b6146bb"
-  },
-  "prepublication_verification": {
-    "path": "verification/V0_8_PREPUBLICATION_VERIFICATION.json",
-    "bytes": 1288,
-    "sha256": "5710a5ed81dcad33b1e42824e13c9b22f3e19dee8c29c3a6b2dff9afafee6767"
-  }
+  "extension_manifest": "artifact/extensions/e27/MANIFEST.json"
 }
