@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Research artifact; own code MIT. See the external asset catalog for exact evidence files."
+message: "Please cite this research artifact if you use the code or recorded measurements."
 title: "The Cost of a Small Subgraph: Execution and Sampling in SEAL-Style Link Prediction"
 type: software
 license: MIT
@@ -21,5 +21,5 @@ contact:
     given-names: Maksim
     affiliation: AI VK, Moscow, Russia
     email: mak.utushkin@gmail.com
-version: 0.10.0
+repository-code: https://github.com/makut/link-prediction-execution-costs-artifact
 date-released: 2026-12-01
