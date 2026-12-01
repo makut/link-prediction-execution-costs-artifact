@@ -1,0 +1,11 @@
+{
+  "blocks": [
+    1,
+    2,
+    3
+  ],
+  "comparison": "Private and public auditor outputs match after excluding only raw_report_sha256 and raw_exit_sha256; those serialized receipt bytes change when technical locations and JSON key order change.",
+  "schema": 1,
+  "scientific_aggregate_projection_sha256": "1390766669ef0e3b170dc607426fe7e3d3f3bf8ef23a31e0afe13ba506d9e966",
+  "status": "PASS"
+}

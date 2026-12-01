@@ -1,0 +1,110 @@
+[
+  {
+    "arm": "reference_union_native_mixed",
+    "horizon": "short320",
+    "index": 1,
+    "job": "q_short320_w1_mixed",
+    "position": 1,
+    "stage": "qualification",
+    "workers": 1
+  },
+  {
+    "arm": "reference_union_native_mixed",
+    "horizon": "short320",
+    "index": 2,
+    "job": "q_short320_w8_mixed",
+    "position": 2,
+    "stage": "qualification",
+    "workers": 8
+  },
+  {
+    "arm": "reference_union_compiled",
+    "horizon": "short320",
+    "index": 3,
+    "job": "q_short320_w8_compiled",
+    "position": 3,
+    "stage": "qualification",
+    "workers": 8
+  },
+  {
+    "arm": "reference_union_compiled",
+    "horizon": "short320",
+    "index": 4,
+    "job": "q_short320_w1_compiled",
+    "position": 4,
+    "stage": "qualification",
+    "workers": 1
+  },
+  {
+    "arm": "reference_union_native_mixed",
+    "horizon": "long6400",
+    "index": 5,
+    "job": "t_long6400_w8_mixed",
+    "position": 1,
+    "stage": "timed",
+    "workers": 8
+  },
+  {
+    "arm": "reference_union_compiled",
+    "horizon": "long6400",
+    "index": 6,
+    "job": "t_long6400_w1_compiled",
+    "position": 2,
+    "stage": "timed",
+    "workers": 1
+  },
+  {
+    "arm": "reference_union_native_mixed",
+    "horizon": "long6400",
+    "index": 7,
+    "job": "t_long6400_w1_mixed",
+    "position": 3,
+    "stage": "timed",
+    "workers": 1
+  },
+  {
+    "arm": "reference_union_compiled",
+    "horizon": "long6400",
+    "index": 8,
+    "job": "t_long6400_w8_compiled",
+    "position": 4,
+    "stage": "timed",
+    "workers": 8
+  },
+  {
+    "arm": "reference_union_compiled",
+    "horizon": "short320",
+    "index": 9,
+    "job": "t_short320_w8_compiled",
+    "position": 1,
+    "stage": "timed",
+    "workers": 8
+  },
+  {
+    "arm": "reference_union_native_mixed",
+    "horizon": "short320",
+    "index": 10,
+    "job": "t_short320_w1_mixed",
+    "position": 2,
+    "stage": "timed",
+    "workers": 1
+  },
+  {
+    "arm": "reference_union_compiled",
+    "horizon": "short320",
+    "index": 11,
+    "job": "t_short320_w1_compiled",
+    "position": 3,
+    "stage": "timed",
+    "workers": 1
+  },
+  {
+    "arm": "reference_union_native_mixed",
+    "horizon": "short320",
+    "index": 12,
+    "job": "t_short320_w8_mixed",
+    "position": 4,
+    "stage": "timed",
+    "workers": 8
+  }
+]

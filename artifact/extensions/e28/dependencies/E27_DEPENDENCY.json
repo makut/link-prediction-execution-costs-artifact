@@ -1,0 +1,122 @@
+{
+  "release": "v0.9.0",
+  "schema": 1,
+  "url": "https://github.com/makut/link-prediction-execution-costs-artifact/releases/download/v0.9.0/e27_mixed_native_v0.9.0.tgz",
+  "verified_content": {
+    "archive": {
+      "bytes": 1291189,
+      "sha256": "08f2d1f3a8251f23233c0106357b809a4a5da401a29ca49a3dee29845409bae0"
+    },
+    "friendster_reports": {
+      "e27/results/block1/friendster/r0_short320_reference_union_compiled/report.json": {
+        "bytes": 93684,
+        "sha256": "0a070d9674c5d6c7e8899f0656dff03cb7f4b36afb3e6b8d56ba7eb552612dbc"
+      },
+      "e27/results/block1/friendster/r0_short320_reference_union_native_mixed/report.json": {
+        "bytes": 95595,
+        "sha256": "819f76527bb4b5a0f0ad81f5c89da2ce9fee8e6ccd75b380f45bde9723ed5c9d"
+      },
+      "e27/results/block1/friendster/r0_short320_reference_union_native_reuse/report.json": {
+        "bytes": 94911,
+        "sha256": "14d9c38a9ab565c430a029df598ffa38b63723dd43580adbf8a07ed4a7db7be7"
+      },
+      "e27/results/block1/friendster/r1_long6400_reference_union_compiled/report.json": {
+        "bytes": 99368,
+        "sha256": "e59e9473701e4aff6c487dae06937ffd1203fa3bc762e98b77cee3ae180977f8"
+      },
+      "e27/results/block1/friendster/r1_long6400_reference_union_native_mixed/report.json": {
+        "bytes": 101278,
+        "sha256": "e24d99048ea51b2a37b8e0e0288df83ff777422399bef3c781c4e6139a8ae53b"
+      },
+      "e27/results/block1/friendster/r1_long6400_reference_union_native_reuse/report.json": {
+        "bytes": 100583,
+        "sha256": "b8580293b171c955dbe9d93c52bf57f38d82c4bdb8ca18e864612d9c618465cc"
+      },
+      "e27/results/block1/friendster/r1_short320_reference_union_compiled/report.json": {
+        "bytes": 93683,
+        "sha256": "a0498ec615f66ce03f5cef41856c2ce2213165fcdb3458f578fc3f766c1c1ed9"
+      },
+      "e27/results/block1/friendster/r1_short320_reference_union_native_mixed/report.json": {
+        "bytes": 95595,
+        "sha256": "d485f7262c74763e5336fa5fa6302121f37b3167e4bc4ac7a2edb32bd463d45b"
+      },
+      "e27/results/block1/friendster/r1_short320_reference_union_native_reuse/report.json": {
+        "bytes": 94912,
+        "sha256": "69ff8421d4ce66dac8caf183940559f52090d53c700883256a8eed69a54233be"
+      },
+      "e27/results/block2/friendster/r0_short320_reference_union_compiled/report.json": {
+        "bytes": 93673,
+        "sha256": "fc9e01c24d1000d770fc9964bea6fd56fb1cf7cf20356aafad2a99486124bd69"
+      },
+      "e27/results/block2/friendster/r0_short320_reference_union_native_mixed/report.json": {
+        "bytes": 95593,
+        "sha256": "25d70dfe37dd26352d83fe4cdf0a3b358d6442f66492d076993b14a45e1797ce"
+      },
+      "e27/results/block2/friendster/r0_short320_reference_union_native_reuse/report.json": {
+        "bytes": 94895,
+        "sha256": "b2aa1f8720e2f83662004d1b693c8dd8d3f65b12882fad2cbf6649b9ff5d1683"
+      },
+      "e27/results/block2/friendster/r2_long6400_reference_union_compiled/report.json": {
+        "bytes": 99371,
+        "sha256": "ed92328c308d769d4d8e227914f29d65af75c91ec9758108b3115f5ae4b6576e"
+      },
+      "e27/results/block2/friendster/r2_long6400_reference_union_native_mixed/report.json": {
+        "bytes": 101278,
+        "sha256": "c5aa9321563219a4673de64d22960434ea01d569ef7c1f6ea05bb431b9979562"
+      },
+      "e27/results/block2/friendster/r2_long6400_reference_union_native_reuse/report.json": {
+        "bytes": 100596,
+        "sha256": "e0cc78635d2957f6460b40712703c6d52e8f604f6a782838f91a5a887d5af520"
+      },
+      "e27/results/block2/friendster/r2_short320_reference_union_compiled/report.json": {
+        "bytes": 93683,
+        "sha256": "6394db2ebe587134c34e8af54997dc9cd1f7a8b0a48f6bf08f9caab7ce1619cd"
+      },
+      "e27/results/block2/friendster/r2_short320_reference_union_native_mixed/report.json": {
+        "bytes": 95596,
+        "sha256": "4896ee04cd079b17be8ebbbc5996d5abd7cada8fe746e87d34e89a14dedade8b"
+      },
+      "e27/results/block2/friendster/r2_short320_reference_union_native_reuse/report.json": {
+        "bytes": 94909,
+        "sha256": "8e3779fc52d37f824109425dd14c6ffa4bce1366a06bc6b82ad1b0ab00df9510"
+      },
+      "e27/results/block3/friendster/r0_short320_reference_union_compiled/report.json": {
+        "bytes": 86619,
+        "sha256": "446731faaaa47d062edf75cb00834868b57879ddb35f33f876122a7ff16adaa0"
+      },
+      "e27/results/block3/friendster/r0_short320_reference_union_native_mixed/report.json": {
+        "bytes": 88528,
+        "sha256": "9d940ab701a6018b438eca23071bbb33df7eb26bd507b0764631c4ab7157dbe1"
+      },
+      "e27/results/block3/friendster/r0_short320_reference_union_native_reuse/report.json": {
+        "bytes": 87844,
+        "sha256": "235625551eecec7e4f93f86da7d1b8dd9bf57cf5d46b73d3f8784c7a404a3b8a"
+      },
+      "e27/results/block3/friendster/r3_long6400_reference_union_compiled/report.json": {
+        "bytes": 92289,
+        "sha256": "a53b006635936086f3846707fa3f1ef7b86057ca1877be3eb1b5d9aec2a1a77b"
+      },
+      "e27/results/block3/friendster/r3_long6400_reference_union_native_mixed/report.json": {
+        "bytes": 94229,
+        "sha256": "09284aa322335685948be18d3797c9b3b08ff83898e6b50cf6ee194c9736e130"
+      },
+      "e27/results/block3/friendster/r3_long6400_reference_union_native_reuse/report.json": {
+        "bytes": 93546,
+        "sha256": "4dcfd88aa7a442085fb03b61dbf83b5aa4043cd1ff415688a88f3105dec690e1"
+      },
+      "e27/results/block3/friendster/r3_short320_reference_union_compiled/report.json": {
+        "bytes": 86615,
+        "sha256": "95555c29a0a5eae2f38a0388aed18c94fbefbb48bebf46078d5bff260b230e3c"
+      },
+      "e27/results/block3/friendster/r3_short320_reference_union_native_mixed/report.json": {
+        "bytes": 88530,
+        "sha256": "367884e3cf4f7d2461aa41e0b25773d88e5f9c47bae75c60d325d6f0279eb56f"
+      },
+      "e27/results/block3/friendster/r3_short320_reference_union_native_reuse/report.json": {
+        "bytes": 87848,
+        "sha256": "150de05163db6eef8c396a37f76c1f1e0cb07e3dd1fcb91e716a9adb56259236"
+      }
+    },
+    "packet_manifest_sha256": "4d22203195b3c70f23086ad449722ca3b56d848a7f233f52af0a4c3176f26750"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "excluded": [
+    "graph data",
+    "model weights",
+    "process logs",
+    "caches",
+    "cluster credentials"
+  ],
+  "policy": "Stable aliases preserve equality and distinctness. No numerical observations are changed.",
+  "replacements": {
+    "absolute_dictionary_keys": "basename; collisions rejected",
+    "absolute_string_paths": "local-file/basename",
+    "allocation_name_and_hostname": "allocation-name-N",
+    "allocation_uid": "valid UUID alias",
+    "gpu_uuid": "valid GPU-UUID alias",
+    "image_registry": "public-image; original sha256 digest retained",
+    "node": "physical-node-N"
+  },
+  "retained": [
+    "all numeric observations and clocks",
+    "worker PIDs",
+    "all worker receipts",
+    "model and typed input hashes",
+    "library/source hashes",
+    "hardware models",
+    "image digests"
+  ],
+  "schema": 1
+}

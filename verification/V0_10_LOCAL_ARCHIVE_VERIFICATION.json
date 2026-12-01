@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "candidate_release": "v0.10.0",
+  "base_public_head": "b29d901115605c5892b67322a3afe35fd52cfb5b",
+  "prepared_utc": "2026-12-01T13:31:14.814833+00:00",
+  "manifest_sha256": "6eb0285cb036f5e6edb58cfe2c6ed6a3722468d6027bbb619cc99f3da6d17bf1",
+  "archive": {
+    "name": "e28_worker_lifetime_v0.10.0.tgz",
+    "bytes": 1745343,
+    "sha256": "c68a1984d69cc3a22d43fbebdff1cc34e606ca479ee78ab8310162311fa2ce88"
+  },
+  "replay": {
+    "status": "PASS_COMPLETE_24",
+    "primary": 24,
+    "excluded_qualifications": 12
+  },
+  "published": false,
+  "replay_scope": "Fresh extraction of the exact generated release archive; stdlib verifier recomputed complete public aggregate.",
+  "publication_gates": [
+    "Independent full-collection review",
+    "Recheck remote main and tag without force",
+    "Explicit root signal to publish"
+  ]
+}

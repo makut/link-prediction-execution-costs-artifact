@@ -1,10 +1,34 @@
-# SEAL-style link prediction: artifact v0.9.0
+# SEAL-style link prediction: artifact v0.10.0
 
 Research artifact for **The Cost of a Small Subgraph: Execution and Sampling in SEAL-Style Link Prediction**.
 
 Maksim Utushkin, Renat Aminov and Alexander D’yakonov — AI VK, Moscow, Russia. Corresponding author: Maksim Utushkin.
 
 This study separates the cost of executing a fixed local-graph query from the effect of changing its sampler. It examines global versus local lookup work, state lifetime, representation memory, and sampled-ranking sensitivity on public Friendster and strict-clean Citation2. The PENCIL bridge checks a richer graph-input contract with a frozen random model.
+
+## Worker count and complete application lifetime (E28)
+
+The v0.10.0 supplement compares one and eight extraction workers on full Friendster using the same compiled local and direct compact native implementations as E27. Each of three fresh H100 allocations runs four qualification applications and eight timed applications. The 12 qualification launches remain separate from the 24 primary observations. Every application checks its initial DGCNN weights, full typed consumed input stream, excluded warmup and individual worker lifecycle receipts.
+
+The table gives median launch-through-returned-wait seconds over three allocation blocks. The two ratio columns are medians of allocation-paired compiled/mixed ratios for the complete application and continuous post-warmup window; above one favors mixed. Each horizon also consumes 256 excluded warmup graphs.
+
+| Measured graphs | Workers | Compiled local (s) | Direct compact (s) | Paired C/M full | Paired C/M window |
+|---:|---:|---:|---:|---:|---:|
+| 320 | 1 | 33.657 | 30.202 | 1.114 | 1.149 |
+| 320 | 8 | 15.133 | 14.033 | 1.069 | 1.213 |
+| 6,400 | 1 | 277.878 | 245.786 | 1.131 | 1.133 |
+| 6,400 | 8 | 49.727 | 45.262 | 1.099 | 1.108 |
+
+The auditor additionally reconstructs measured-window, startup, first-batch and shutdown intervals, worker-count ratios and their implementation interaction. Per-worker native initialization overlaps across processes; the first-start to last-finish envelope is elapsed time. Logical private lookup allocation is 524,866,928 bytes at one worker and 4,198,935,424 bytes at eight workers. These are not RSS or PSS measurements. Worker count also changes prefetch concurrency and effective CPU parallelism. Three rows of a four-treatment Williams design leave residual order imbalance. All three allocations reused one physical node and one GPU. Only within-allocation intervals are subtracted.
+
+Download the [E28 source and all recorded applications](https://github.com/makut/link-prediction-execution-costs-artifact/releases/download/v0.10.0/e28_worker_lifetime_v0.10.0.tgz) (1,745,343 bytes), SHA256 `c68a1984d69cc3a22d43fbebdff1cc34e606ca479ee78ab8310162311fa2ce88`. Verify from a fresh directory with Python 3.10 or later:
+
+```sh
+tar -xzf e28_worker_lifetime_v0.10.0.tgz
+python3 -B e28/verify_extension.py --manifest-sha256 6eb0285cb036f5e6edb58cfe2c6ed6a3722468d6027bbb619cc99f3da6d17bf1
+```
+
+Recorded verification uses only the standard library, the supplied observations and the included 1.29 MB pinned E27 archive. No graph, model, GPU or network is needed. [E28 replay instructions](artifact/extensions/e28/README.md) describe fresh execution, which additionally needs the pinned Linux/CUDA stack, an H100 and the exact compact full Friendster graph. Infrastructure identities are replaced by stable aliases; all numeric observations and worker receipts remain intact. This is an execution-cost control and does not establish a link-prediction accuracy improvement.
 
 ## Reading the sampler’s compact graph directly
 

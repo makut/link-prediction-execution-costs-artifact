@@ -1,0 +1,2827 @@
+{
+  "status": "PASS_COMPLETE_24",
+  "blocks": [
+    1,
+    2,
+    3
+  ],
+  "primary_count": 24,
+  "excluded_qualification_count": 12,
+  "placement": {
+    "node_identity_by_block": [
+      1,
+      1,
+      1
+    ],
+    "node_distinct_count": 1,
+    "gpu_identity_by_block": [
+      1,
+      1,
+      1
+    ],
+    "gpu_distinct_count": 1
+  },
+  "source": {
+    "packet_manifest_sha256": "4d22203195b3c70f23086ad449722ca3b56d848a7f233f52af0a4c3176f26750",
+    "per_block_plan_sha256": {
+      "1": "9143bb92206f9d78686f09d71e9e8dcd2a85b61c68ee34f8671ab64aa534e142",
+      "2": "6e46f4e65f45bf1e89795d237e7c96f451ae8392df3e55846b2a615a798173e2",
+      "3": "02004e3b6b01426fd8c7a87d60f7220cbdc871d7b79385f3f823690590c28909"
+    },
+    "prospective_combined_plan_sha256": "79048fc7ec3fc59a30ff54766c10e8ae920e9e3bbc441faa28c5abb5a6980e6b",
+    "reference_replay": "v0.9.0 / e27/app/packet_final",
+    "runner_sha256": "e8a8887fd54d0d0c3eec7244ea8ad5e2114c750ce8b02b59706202ace9cbe70d",
+    "source_files": 55
+  },
+  "e26_reference_archive_sha256": "ba8b964795abd1f79c75f0a1a47be03bd4a0dcbe538ca50251d1eafbd717c5ae",
+  "e26_reference_projection_sha256": "b2db20462d4d7d768ef43389138022e9ff9daf005a6c37c35b26c0fe1dad49a4",
+  "initial_model_sha256": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+  "dataset": "friendster",
+  "nodes": 65608366,
+  "stored_entries": 3612134270,
+  "private_lookup_bytes_by_mixed_worker_count": {
+    "1": 524866928,
+    "8": 4198935424
+  },
+  "primary": [
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 1,
+      "allocation_block": 1,
+      "start_ns": 6666199038019071,
+      "returned_wait_ns": 6666232695281357,
+      "wall_s": 33.657262286,
+      "window_s": 12.941183341,
+      "before_window_s": 17.587522952,
+      "after_window_s": 3.128555993,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "0470e74c0f4f71596b141f29dfa225f0e4d4017d7c43775bb2b23bae5a7594a1",
+      "raw_exit_sha256": "107e46f602fa26e7fcd8ed2dcc04cb6a82ac9d7ab11d46caa75fe550eaf0232a",
+      "stage": "timed",
+      "job_index": 5,
+      "first_ready_s": 8.178119803,
+      "first_trained_s": 8.820054002
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 2,
+      "allocation_block": 1,
+      "start_ns": 6666232809953989,
+      "returned_wait_ns": 6666247943160758,
+      "wall_s": 15.133206769,
+      "window_s": 2.981008626,
+      "before_window_s": 9.039851559,
+      "after_window_s": 3.112346584,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "c2187072bfa4c6bb688d459fb266a2b8de49ec32561e3dfc7f51c6108cc00976",
+      "raw_exit_sha256": "70616609ce9a70c8608ca310984283abfe944f3c98821c2a47ed7f2fde69edf4",
+      "stage": "timed",
+      "job_index": 6,
+      "first_ready_s": 8.237161527,
+      "first_trained_s": 8.898426549
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 3,
+      "allocation_block": 1,
+      "start_ns": 6666248053808126,
+      "returned_wait_ns": 6666262035516885,
+      "wall_s": 13.981708759,
+      "window_s": 2.314411379,
+      "before_window_s": 8.764192747,
+      "after_window_s": 2.903104633,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.09516158793121576,
+            "adapter_s": 0.095664712
+          },
+          {
+            "worker": 1,
+            "native_s": 0.09580716956406832,
+            "adapter_s": 0.096300654
+          },
+          {
+            "worker": 2,
+            "native_s": 0.0954724783077836,
+            "adapter_s": 0.095948709
+          },
+          {
+            "worker": 3,
+            "native_s": 0.0920677026733756,
+            "adapter_s": 0.092617891
+          },
+          {
+            "worker": 4,
+            "native_s": 0.09509115014225245,
+            "adapter_s": 0.09558325
+          },
+          {
+            "worker": 5,
+            "native_s": 0.09139286633580923,
+            "adapter_s": 0.091900736
+          },
+          {
+            "worker": 6,
+            "native_s": 0.09319738671183586,
+            "adapter_s": 0.093675131
+          },
+          {
+            "worker": 7,
+            "native_s": 0.0945375831797719,
+            "adapter_s": 0.09502279
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.09516158793121576,
+            0.09580716956406832,
+            0.0954724783077836,
+            0.0920677026733756,
+            0.09509115014225245,
+            0.09139286633580923,
+            0.09319738671183586,
+            0.0945375831797719
+          ],
+          "min": 0.09139286633580923,
+          "median": 0.09481436666101217,
+          "max": 0.09580716956406832
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.095664712,
+            0.096300654,
+            0.095948709,
+            0.092617891,
+            0.09558325,
+            0.091900736,
+            0.093675131,
+            0.09502279
+          ],
+          "min": 0.091900736,
+          "median": 0.09530301999999999,
+          "max": 0.096300654
+        },
+        "earliest_begin_to_latest_end_s": 0.135297679
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "f49dc8d4a3d62d4519315712fa7465fbbc6b949e60d46b3bd64bc777fd30839d",
+      "raw_exit_sha256": "59460c46506298791b667e2e33ae809c38286d72a107cf689f7be84881088569",
+      "stage": "timed",
+      "job_index": 7,
+      "first_ready_s": 8.013179714,
+      "first_trained_s": 8.714043616
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 4,
+      "allocation_block": 1,
+      "start_ns": 6666262148149757,
+      "returned_wait_ns": 6666292299754170,
+      "wall_s": 30.151604413,
+      "window_s": 11.1261592,
+      "before_window_s": 16.025656319,
+      "after_window_s": 2.999788894,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08044338040053844,
+            "adapter_s": 0.081006893
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08044338040053844
+          ],
+          "min": 0.08044338040053844,
+          "median": 0.08044338040053844,
+          "max": 0.08044338040053844
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.081006893
+          ],
+          "min": 0.081006893,
+          "median": 0.081006893,
+          "max": 0.081006893
+        },
+        "earliest_begin_to_latest_end_s": 0.081006893
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "26d88213ded7320f5902b63f9c222cf0690b7344747e37fd456178e16aedd067",
+      "raw_exit_sha256": "47ad69076b92518098a6d0a2664dc064f6b32e53ec86bd38acf70aa9abbfab0e",
+      "stage": "timed",
+      "job_index": 8,
+      "first_ready_s": 7.770988399,
+      "first_trained_s": 8.375964276
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "long6400",
+      "position": 1,
+      "allocation_block": 1,
+      "start_ns": 6666292409214271,
+      "returned_wait_ns": 6666536595140144,
+      "wall_s": 244.185925873,
+      "window_s": 225.059652761,
+      "before_window_s": 15.952955331,
+      "after_window_s": 3.173317781,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.0784076489508152,
+            "adapter_s": 0.078929653
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.0784076489508152
+          ],
+          "min": 0.0784076489508152,
+          "median": 0.0784076489508152,
+          "max": 0.0784076489508152
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.078929653
+          ],
+          "min": 0.078929653,
+          "median": 0.078929653,
+          "max": 0.078929653
+        },
+        "earliest_begin_to_latest_end_s": 0.078929653
+      },
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6688,
+      "unconsumed_prefetch": 32,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "95f65e0641d7922331b3df642da61307f3056133bd5befda61fe104173bc4158",
+      "raw_exit_sha256": "b982315574cabd4b3bfe8b51386fc792ca14edfa16f2c1d9d21fafc5e30f0598",
+      "stage": "timed",
+      "job_index": 9,
+      "first_ready_s": 7.766870717,
+      "first_trained_s": 8.392945312
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "long6400",
+      "position": 2,
+      "allocation_block": 1,
+      "start_ns": 6666536705245770,
+      "returned_wait_ns": 6666582120132915,
+      "wall_s": 45.414887145,
+      "window_s": 33.240961496,
+      "before_window_s": 8.666903998,
+      "after_window_s": 3.507021651,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08853088598698378,
+            "adapter_s": 0.08902903
+          },
+          {
+            "worker": 1,
+            "native_s": 0.08468206133693457,
+            "adapter_s": 0.085274309
+          },
+          {
+            "worker": 2,
+            "native_s": 0.08183997124433517,
+            "adapter_s": 0.082463978
+          },
+          {
+            "worker": 3,
+            "native_s": 0.08913933392614126,
+            "adapter_s": 0.089631707
+          },
+          {
+            "worker": 4,
+            "native_s": 0.08911334723234177,
+            "adapter_s": 0.089635847
+          },
+          {
+            "worker": 5,
+            "native_s": 0.08957540802657604,
+            "adapter_s": 0.090069451
+          },
+          {
+            "worker": 6,
+            "native_s": 0.08102045115083456,
+            "adapter_s": 0.081631538
+          },
+          {
+            "worker": 7,
+            "native_s": 0.08867423143237829,
+            "adapter_s": 0.089158061
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08853088598698378,
+            0.08468206133693457,
+            0.08183997124433517,
+            0.08913933392614126,
+            0.08911334723234177,
+            0.08957540802657604,
+            0.08102045115083456,
+            0.08867423143237829
+          ],
+          "min": 0.08102045115083456,
+          "median": 0.08860255870968103,
+          "max": 0.08957540802657604
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.08902903,
+            0.085274309,
+            0.082463978,
+            0.089631707,
+            0.089635847,
+            0.090069451,
+            0.081631538,
+            0.089158061
+          ],
+          "min": 0.081631538,
+          "median": 0.0890935455,
+          "max": 0.090069451
+        },
+        "earliest_begin_to_latest_end_s": 0.117946351
+      },
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6912,
+      "unconsumed_prefetch": 256,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "ccad02b94ee5dafde3f2f4894c6a3bdf7d2261f15b4ac68e3cc6baae65deacd4",
+      "raw_exit_sha256": "1f7570e31d5f664f3c76bf26dfc88ed58c6dc5f0c0e284783beb4a1e5d8cc9c9",
+      "stage": "timed",
+      "job_index": 10,
+      "first_ready_s": 7.989244919,
+      "first_trained_s": 8.61851616
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "long6400",
+      "position": 3,
+      "allocation_block": 1,
+      "start_ns": 6666582234919696,
+      "returned_wait_ns": 6666631671678137,
+      "wall_s": 49.436758441,
+      "window_s": 36.650180557,
+      "before_window_s": 9.112509149,
+      "after_window_s": 3.674068735,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6912,
+      "unconsumed_prefetch": 256,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "0c6f1320da37156080df304e3790f3ad40306cff1c7f3abfdad929450f52046a",
+      "raw_exit_sha256": "a2c94cf9830af7cccf6a6757616ea176f1cbba1fbe1095283f01691a3ea3444d",
+      "stage": "timed",
+      "job_index": 11,
+      "first_ready_s": 8.452256087,
+      "first_trained_s": 9.064061092
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "long6400",
+      "position": 4,
+      "allocation_block": 1,
+      "start_ns": 6666631780420846,
+      "returned_wait_ns": 6666910385058462,
+      "wall_s": 278.604637616,
+      "window_s": 258.03289293,
+      "before_window_s": 17.277352038,
+      "after_window_s": 3.294392648,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6688,
+      "unconsumed_prefetch": 32,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "e83b187c2d19cd906eaa255c55a183c8256cbb9bcde799f25c99a4d75e00cc0e",
+      "raw_exit_sha256": "9c6646e4ca161ab60aa2e05315bc45abe2be266e8002ee10272a149133124e9d",
+      "stage": "timed",
+      "job_index": 12,
+      "first_ready_s": 7.986475221,
+      "first_trained_s": 8.589214175
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "long6400",
+      "position": 1,
+      "allocation_block": 2,
+      "start_ns": 6667416048251412,
+      "returned_wait_ns": 6667461310148130,
+      "wall_s": 45.261896718,
+      "window_s": 33.067264996,
+      "before_window_s": 8.889704944,
+      "after_window_s": 3.304926778,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.11519471742212772,
+            "adapter_s": 0.115719578
+          },
+          {
+            "worker": 1,
+            "native_s": 0.09146136976778507,
+            "adapter_s": 0.091941314
+          },
+          {
+            "worker": 2,
+            "native_s": 0.09159176889806986,
+            "adapter_s": 0.092138658
+          },
+          {
+            "worker": 3,
+            "native_s": 0.09067712165415287,
+            "adapter_s": 0.09124514
+          },
+          {
+            "worker": 4,
+            "native_s": 0.17946890462189913,
+            "adapter_s": 0.180033861
+          },
+          {
+            "worker": 5,
+            "native_s": 0.09163345023989677,
+            "adapter_s": 0.092139422
+          },
+          {
+            "worker": 6,
+            "native_s": 0.08096942957490683,
+            "adapter_s": 0.081647999
+          },
+          {
+            "worker": 7,
+            "native_s": 0.179614438675344,
+            "adapter_s": 0.180108823
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.11519471742212772,
+            0.09146136976778507,
+            0.09159176889806986,
+            0.09067712165415287,
+            0.17946890462189913,
+            0.09163345023989677,
+            0.08096942957490683,
+            0.179614438675344
+          ],
+          "min": 0.08096942957490683,
+          "median": 0.09161260956898332,
+          "max": 0.179614438675344
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.115719578,
+            0.091941314,
+            0.092138658,
+            0.09124514,
+            0.180033861,
+            0.092139422,
+            0.081647999,
+            0.180108823
+          ],
+          "min": 0.081647999,
+          "median": 0.09213904,
+          "max": 0.180108823
+        },
+        "earliest_begin_to_latest_end_s": 0.226394417
+      },
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6912,
+      "unconsumed_prefetch": 256,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "d8d6d65cd7e445c1a7c25a093926d470d2cd353850a00432ecff2953a882c467",
+      "raw_exit_sha256": "819998f46f0be3022a8cbfd3e3b18e1ef982f8bca9186ef8a98af55444e82ebf",
+      "stage": "timed",
+      "job_index": 5,
+      "first_ready_s": 8.195860713,
+      "first_trained_s": 8.840570488
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "long6400",
+      "position": 2,
+      "allocation_block": 2,
+      "start_ns": 6667461439732325,
+      "returned_wait_ns": 6667739318148570,
+      "wall_s": 277.878416245,
+      "window_s": 256.672255148,
+      "before_window_s": 17.920981182,
+      "after_window_s": 3.285179915,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6688,
+      "unconsumed_prefetch": 32,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "33ff3c7bfa39c2af62af22b11326da0ec6eef7d45d5d15b6993c5d74ca415af5",
+      "raw_exit_sha256": "7ad9ac35649ee68141a167bd1509b64d75223a9048f8f03646aacc3fb8d3feb0",
+      "stage": "timed",
+      "job_index": 6,
+      "first_ready_s": 8.406581207,
+      "first_trained_s": 9.060204747
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "long6400",
+      "position": 3,
+      "allocation_block": 2,
+      "start_ns": 6667739437299555,
+      "returned_wait_ns": 6667985223083448,
+      "wall_s": 245.785783893,
+      "window_s": 226.521278797,
+      "before_window_s": 16.123467931,
+      "after_window_s": 3.141037165,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.07976564019918442,
+            "adapter_s": 0.080331393
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.07976564019918442
+          ],
+          "min": 0.07976564019918442,
+          "median": 0.07976564019918442,
+          "max": 0.07976564019918442
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.080331393
+          ],
+          "min": 0.080331393,
+          "median": 0.080331393,
+          "max": 0.080331393
+        },
+        "earliest_begin_to_latest_end_s": 0.080331393
+      },
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6688,
+      "unconsumed_prefetch": 32,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "e1782ec8e1a7a8a462b525035963015d9c5f2e6fe3b5d1d4a0175360beebb44d",
+      "raw_exit_sha256": "2774e56e756857fd21459c5a7fddd125ccc56b9a571595c369487e780250aff9",
+      "stage": "timed",
+      "job_index": 7,
+      "first_ready_s": 7.862819476,
+      "first_trained_s": 8.491731603
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "long6400",
+      "position": 4,
+      "allocation_block": 2,
+      "start_ns": 6667985341038257,
+      "returned_wait_ns": 6668035068104359,
+      "wall_s": 49.727066102,
+      "window_s": 36.640180198,
+      "before_window_s": 9.380450427,
+      "after_window_s": 3.706435477,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6912,
+      "unconsumed_prefetch": 256,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "1752044455e80aaff9ebe2eabcda93836f2c84a04a1fd39335c77edbe244f834",
+      "raw_exit_sha256": "f091f297f6da963806f7d3f254e912eca92fb8a1c349ea1082cb65c240768608",
+      "stage": "timed",
+      "job_index": 8,
+      "first_ready_s": 8.696841432,
+      "first_trained_s": 9.314850993
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 1,
+      "allocation_block": 2,
+      "start_ns": 6668035184801928,
+      "returned_wait_ns": 6668050113002729,
+      "wall_s": 14.928200801,
+      "window_s": 2.653685308,
+      "before_window_s": 9.160809748,
+      "after_window_s": 3.113705745,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "8edae5347e2c22063c33d53741ebb11b6210ad86272b51913e0c009c8e06112d",
+      "raw_exit_sha256": "b5517d2fe045aab141331bee08178096c828eafdea86db72c6aa3eca5070f6a8",
+      "stage": "timed",
+      "job_index": 9,
+      "first_ready_s": 8.475022814,
+      "first_trained_s": 9.109649324
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 2,
+      "allocation_block": 2,
+      "start_ns": 6668050244507530,
+      "returned_wait_ns": 6668080446808865,
+      "wall_s": 30.202301335,
+      "window_s": 11.062980489,
+      "before_window_s": 16.169800587,
+      "after_window_s": 2.969520259,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08020219579339027,
+            "adapter_s": 0.080730702
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08020219579339027
+          ],
+          "min": 0.08020219579339027,
+          "median": 0.08020219579339027,
+          "max": 0.08020219579339027
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.080730702
+          ],
+          "min": 0.080730702,
+          "median": 0.080730702,
+          "max": 0.080730702
+        },
+        "earliest_begin_to_latest_end_s": 0.080730702
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "261fbb0cf421648dfd59a2bc6cfe81538f54083b2fdf12dfac5197f64b80d3e8",
+      "raw_exit_sha256": "66f008a163fdcbb38f8b52d718a4bdc8fcb9a834cb9766c170a4feb34e5075e0",
+      "stage": "timed",
+      "job_index": 10,
+      "first_ready_s": 7.927090371,
+      "first_trained_s": 8.548182211
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 3,
+      "allocation_block": 2,
+      "start_ns": 6668080577867126,
+      "returned_wait_ns": 6668114236148846,
+      "wall_s": 33.65828172,
+      "window_s": 12.716642938,
+      "before_window_s": 17.768334204,
+      "after_window_s": 3.173304578,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "68fb8cf09a0202517765af45edf0cb6190b8418d1446fdfd101a454e417e4ca7",
+      "raw_exit_sha256": "4c9d8cd050ec3a2f62ec8846372021bbadde3d41bad9d96df9b7d98d3a8227d4",
+      "stage": "timed",
+      "job_index": 11,
+      "first_ready_s": 8.221957391,
+      "first_trained_s": 8.949551117
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 4,
+      "allocation_block": 2,
+      "start_ns": 6668114364721836,
+      "returned_wait_ns": 6668128397237020,
+      "wall_s": 14.032515184,
+      "window_s": 2.352791273,
+      "before_window_s": 8.7419634,
+      "after_window_s": 2.937760511,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08521463628858328,
+            "adapter_s": 0.085745813
+          },
+          {
+            "worker": 1,
+            "native_s": 0.0862492686137557,
+            "adapter_s": 0.08677839
+          },
+          {
+            "worker": 2,
+            "native_s": 0.0788735430687666,
+            "adapter_s": 0.079496045
+          },
+          {
+            "worker": 3,
+            "native_s": 0.08200984448194504,
+            "adapter_s": 0.082552906
+          },
+          {
+            "worker": 4,
+            "native_s": 0.08155584335327148,
+            "adapter_s": 0.08207735
+          },
+          {
+            "worker": 5,
+            "native_s": 0.08368007000535727,
+            "adapter_s": 0.084228499
+          },
+          {
+            "worker": 6,
+            "native_s": 0.08309929631650448,
+            "adapter_s": 0.08363468
+          },
+          {
+            "worker": 7,
+            "native_s": 0.08402631990611553,
+            "adapter_s": 0.084515529
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08521463628858328,
+            0.0862492686137557,
+            0.0788735430687666,
+            0.08200984448194504,
+            0.08155584335327148,
+            0.08368007000535727,
+            0.08309929631650448,
+            0.08402631990611553
+          ],
+          "min": 0.0788735430687666,
+          "median": 0.08338968316093087,
+          "max": 0.0862492686137557
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.085745813,
+            0.08677839,
+            0.079496045,
+            0.082552906,
+            0.08207735,
+            0.084228499,
+            0.08363468,
+            0.084515529
+          ],
+          "min": 0.079496045,
+          "median": 0.0839315895,
+          "max": 0.08677839
+        },
+        "earliest_begin_to_latest_end_s": 0.407373497
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "b1d5823a034de54810f9924154d8d23d45526e61097a2ad5cb342416f3055c7a",
+      "raw_exit_sha256": "d81a51f5257b8871f4ef5bb19389cf8bddc6d5462829badff6c80e03bc7c4dfd",
+      "stage": "timed",
+      "job_index": 12,
+      "first_ready_s": 7.94682577,
+      "first_trained_s": 8.68186477
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 1,
+      "allocation_block": 3,
+      "start_ns": 6668627341892925,
+      "returned_wait_ns": 6668658756623823,
+      "wall_s": 31.414730898,
+      "window_s": 11.763155402,
+      "before_window_s": 16.602186825,
+      "after_window_s": 3.049388671,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08244837448000908,
+            "adapter_s": 0.082977414
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08244837448000908
+          ],
+          "min": 0.08244837448000908,
+          "median": 0.08244837448000908,
+          "max": 0.08244837448000908
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.082977414
+          ],
+          "min": 0.082977414,
+          "median": 0.082977414,
+          "max": 0.082977414
+        },
+        "earliest_begin_to_latest_end_s": 0.082977414
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "7a4ea3b7dc2efc682c52f7295b4c8e40f8ec383c8b3704d923cf81f0902822df",
+      "raw_exit_sha256": "2c6aadba5e10dc43c661aa34b8e68931a67fa2235eb4a010a51f7227c1c57bcc",
+      "stage": "timed",
+      "job_index": 5,
+      "first_ready_s": 7.852692387,
+      "first_trained_s": 8.48061456
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 2,
+      "allocation_block": 3,
+      "start_ns": 6668658883123900,
+      "returned_wait_ns": 6668673368211461,
+      "wall_s": 14.485087561,
+      "window_s": 2.389420054,
+      "before_window_s": 9.041955159,
+      "after_window_s": 3.053712348,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.09061404597014189,
+            "adapter_s": 0.091195177
+          },
+          {
+            "worker": 1,
+            "native_s": 0.09113469906151295,
+            "adapter_s": 0.091653381
+          },
+          {
+            "worker": 2,
+            "native_s": 0.09100970439612865,
+            "adapter_s": 0.091515423
+          },
+          {
+            "worker": 3,
+            "native_s": 0.1886467793956399,
+            "adapter_s": 0.189218974
+          },
+          {
+            "worker": 4,
+            "native_s": 0.09141728933900595,
+            "adapter_s": 0.091921578
+          },
+          {
+            "worker": 5,
+            "native_s": 0.08219743240624666,
+            "adapter_s": 0.082839318
+          },
+          {
+            "worker": 6,
+            "native_s": 0.11030099261552095,
+            "adapter_s": 0.110874937
+          },
+          {
+            "worker": 7,
+            "native_s": 0.1927630715072155,
+            "adapter_s": 0.19330662
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.09061404597014189,
+            0.09113469906151295,
+            0.09100970439612865,
+            0.1886467793956399,
+            0.09141728933900595,
+            0.08219743240624666,
+            0.11030099261552095,
+            0.1927630715072155
+          ],
+          "min": 0.08219743240624666,
+          "median": 0.09127599420025945,
+          "max": 0.1927630715072155
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.091195177,
+            0.091653381,
+            0.091515423,
+            0.189218974,
+            0.091921578,
+            0.082839318,
+            0.110874937,
+            0.19330662
+          ],
+          "min": 0.082839318,
+          "median": 0.0917874795,
+          "max": 0.19330662
+        },
+        "earliest_begin_to_latest_end_s": 0.271064367
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "7677dc640758abb8c5d49b234dde9a6c3e5c2e5cc69f59f4128f82a408368010",
+      "raw_exit_sha256": "c1fc6c44e7ee25e51b315c7632b40b5902ad931b84fe965d9d4dcd4cce19cd15",
+      "stage": "timed",
+      "job_index": 6,
+      "first_ready_s": 8.333798886,
+      "first_trained_s": 8.987192055
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 3,
+      "allocation_block": 3,
+      "start_ns": 6668673494088123,
+      "returned_wait_ns": 6668688980855546,
+      "wall_s": 15.486767423,
+      "window_s": 2.899155748,
+      "before_window_s": 9.244797628,
+      "after_window_s": 3.342814047,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "373cb7f2cb3a6c7f6c634c4c202ab7f8de86e5945f834d642d84e653db9d8489",
+      "raw_exit_sha256": "214b2a7b74a43d62588dfb494f63cd0ab8d077aad75484895a15d11dd2699bdf",
+      "stage": "timed",
+      "job_index": 7,
+      "first_ready_s": 8.575301486,
+      "first_trained_s": 9.193777379
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 4,
+      "allocation_block": 3,
+      "start_ns": 6668689107124450,
+      "returned_wait_ns": 6668722620714177,
+      "wall_s": 33.513589727,
+      "window_s": 12.64611895,
+      "before_window_s": 17.698284287,
+      "after_window_s": 3.16918649,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "1af9e3a61e199ef8a2fdbeff353d91f78440ed8aed21f9062a857f1c09ea9168",
+      "raw_exit_sha256": "42f72db7bcd2cceac3df3fbdfeeca3c3c33520b42bc94b3bf242909b4ca6d4b7",
+      "stage": "timed",
+      "job_index": 8,
+      "first_ready_s": 8.308687217,
+      "first_trained_s": 8.922661703
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "long6400",
+      "position": 1,
+      "allocation_block": 3,
+      "start_ns": 6668722746141962,
+      "returned_wait_ns": 6668999949543734,
+      "wall_s": 277.203401772,
+      "window_s": 256.219342438,
+      "before_window_s": 17.480254375,
+      "after_window_s": 3.503804959,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6688,
+      "unconsumed_prefetch": 32,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "f5a97453e8a01749d62ebc235420ee1026dcd66ec71d0d7cf65bf539354358e8",
+      "raw_exit_sha256": "9fdbdcfd7f40195063ccb672f2b4d2590535a5f519416a6cf4a0859ece6bab3e",
+      "stage": "timed",
+      "job_index": 9,
+      "first_ready_s": 8.054946943,
+      "first_trained_s": 8.667787067
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "long6400",
+      "position": 2,
+      "allocation_block": 3,
+      "start_ns": 6669000077751802,
+      "returned_wait_ns": 6669050510259501,
+      "wall_s": 50.432507699,
+      "window_s": 36.919106742,
+      "before_window_s": 9.439950004,
+      "after_window_s": 4.073450953,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6912,
+      "unconsumed_prefetch": 256,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "d8b1c7b207a02eb6a8c0a8188a54f4d32195b3f95b8390c4e1165c38a1a1172d",
+      "raw_exit_sha256": "6ba348e046c2f274749462e5dd4da1ffb3200539ff45233d835c390357c2c9bb",
+      "stage": "timed",
+      "job_index": 10,
+      "first_ready_s": 8.735167262,
+      "first_trained_s": 9.387211026
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "long6400",
+      "position": 3,
+      "allocation_block": 3,
+      "start_ns": 6669050637286202,
+      "returned_wait_ns": 6669095612759051,
+      "wall_s": 44.975472849,
+      "window_s": 32.97158274,
+      "before_window_s": 8.506095848,
+      "after_window_s": 3.497794261,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.09160444140434265,
+            "adapter_s": 0.092125498
+          },
+          {
+            "worker": 1,
+            "native_s": 0.0869525009766221,
+            "adapter_s": 0.08745619
+          },
+          {
+            "worker": 2,
+            "native_s": 0.0869987877085805,
+            "adapter_s": 0.087468743
+          },
+          {
+            "worker": 3,
+            "native_s": 0.08820884115993977,
+            "adapter_s": 0.088732131
+          },
+          {
+            "worker": 4,
+            "native_s": 0.08096091169863939,
+            "adapter_s": 0.081534642
+          },
+          {
+            "worker": 5,
+            "native_s": 0.0932210199534893,
+            "adapter_s": 0.093850689
+          },
+          {
+            "worker": 6,
+            "native_s": 0.08685415703803301,
+            "adapter_s": 0.087400944
+          },
+          {
+            "worker": 7,
+            "native_s": 0.087013004347682,
+            "adapter_s": 0.087492152
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.09160444140434265,
+            0.0869525009766221,
+            0.0869987877085805,
+            0.08820884115993977,
+            0.08096091169863939,
+            0.0932210199534893,
+            0.08685415703803301,
+            0.087013004347682
+          ],
+          "min": 0.08096091169863939,
+          "median": 0.08700589602813125,
+          "max": 0.0932210199534893
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.092125498,
+            0.08745619,
+            0.087468743,
+            0.088732131,
+            0.081534642,
+            0.093850689,
+            0.087400944,
+            0.087492152
+          ],
+          "min": 0.081534642,
+          "median": 0.0874804475,
+          "max": 0.093850689
+        },
+        "earliest_begin_to_latest_end_s": 0.163513804
+      },
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6912,
+      "unconsumed_prefetch": 256,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "7fc5fc989d481f6037f10d150d67395f6eaf65cd91112a5701e442a52d300123",
+      "raw_exit_sha256": "0c58c0936f2f3a346205ea22681ed70a5f59a6b85d6f6b7da1a93ed2012ff44f",
+      "stage": "timed",
+      "job_index": 11,
+      "first_ready_s": 7.826472943,
+      "first_trained_s": 8.456467422
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "long6400",
+      "position": 4,
+      "allocation_block": 3,
+      "start_ns": 6669095738271969,
+      "returned_wait_ns": 6669341577293300,
+      "wall_s": 245.839021331,
+      "window_s": 226.456232056,
+      "before_window_s": 16.217600944,
+      "after_window_s": 3.165188331,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.07954899128526449,
+            "adapter_s": 0.080086448
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.07954899128526449
+          ],
+          "min": 0.07954899128526449,
+          "median": 0.07954899128526449,
+          "max": 0.07954899128526449
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.080086448
+          ],
+          "min": 0.080086448,
+          "median": 0.080086448,
+          "max": 0.080086448
+        },
+        "earliest_begin_to_latest_end_s": 0.080086448
+      },
+      "consumed": 6656,
+      "measured": 6400,
+      "completed_extractions": 6688,
+      "unconsumed_prefetch": 32,
+      "digest": "b05b08ea94bc706fb4d59026855ea0cb69c1310414b145190091aa47c9a51cb5",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "3de88affbfcae3c85aa4a719033b301f8c2202c43b2e2e8263f7dc1687ed8fe4",
+      "raw_exit_sha256": "ea04e9a69de87aedb81bed146f074caa9060d3d970acebea707d61d79f8abdab",
+      "stage": "timed",
+      "job_index": 12,
+      "first_ready_s": 7.731667225,
+      "first_trained_s": 8.349580144
+    }
+  ],
+  "excluded_qualifications": [
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 1,
+      "allocation_block": 1,
+      "start_ns": 6666105635658179,
+      "returned_wait_ns": 6666121320609130,
+      "wall_s": 15.684950951,
+      "window_s": 2.652909728,
+      "before_window_s": 9.830770723,
+      "after_window_s": 3.2012705,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "92f9d3ae68714318c8107bcee38418f6102d5bd2cd39f100fb54600d4dd17870",
+      "raw_exit_sha256": "fc81ea24c3da5ba2357e60341fee29345b54b6328bdef035f1a894f025c5da12",
+      "stage": "qualification",
+      "job_index": 1,
+      "first_ready_s": 9.11862819,
+      "first_trained_s": 9.779404002
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 2,
+      "allocation_block": 1,
+      "start_ns": 6666121426909419,
+      "returned_wait_ns": 6666151627934202,
+      "wall_s": 30.201024783,
+      "window_s": 11.046374872,
+      "before_window_s": 16.205649276,
+      "after_window_s": 2.949000635,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08010735642164946,
+            "adapter_s": 0.080636277
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08010735642164946
+          ],
+          "min": 0.08010735642164946,
+          "median": 0.08010735642164946,
+          "max": 0.08010735642164946
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.080636277
+          ],
+          "min": 0.080636277,
+          "median": 0.080636277,
+          "max": 0.080636277
+        },
+        "earliest_begin_to_latest_end_s": 0.080636277
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "d86f1ad22d271f2b6c9289426e8c1cbb2ba6024d15b10bc5a340bf6af24d5630",
+      "raw_exit_sha256": "7653e4d165e82990d4ec1049d13e20947348ac8b1fb59367b1eb2c50a57b9b52",
+      "stage": "qualification",
+      "job_index": 2,
+      "first_ready_s": 7.827178642,
+      "first_trained_s": 8.437812488
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 3,
+      "allocation_block": 1,
+      "start_ns": 6666151730488410,
+      "returned_wait_ns": 6666184736557265,
+      "wall_s": 33.006068855,
+      "window_s": 12.617409113,
+      "before_window_s": 17.297750262,
+      "after_window_s": 3.09090948,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "0bec72ecd3d1819eb529f2cacd89dfca27879aeb773027296c62951ececff5b8",
+      "raw_exit_sha256": "f03194a49bc83e313c441bf7756fe5a5a2e517a3f7ca5836e51b5bd1cc3d020b",
+      "stage": "qualification",
+      "job_index": 3,
+      "first_ready_s": 7.988140733,
+      "first_trained_s": 8.616516026
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 4,
+      "allocation_block": 1,
+      "start_ns": 6666184842196800,
+      "returned_wait_ns": 6666198924810228,
+      "wall_s": 14.082613428,
+      "window_s": 2.436883704,
+      "before_window_s": 8.710702078,
+      "after_window_s": 2.935027646,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.09357229340821505,
+            "adapter_s": 0.094113566
+          },
+          {
+            "worker": 1,
+            "native_s": 0.09601383563131094,
+            "adapter_s": 0.096498805
+          },
+          {
+            "worker": 2,
+            "native_s": 0.11007054895162582,
+            "adapter_s": 0.110605299
+          },
+          {
+            "worker": 3,
+            "native_s": 0.09447176288813353,
+            "adapter_s": 0.094949221
+          },
+          {
+            "worker": 4,
+            "native_s": 0.09464395977556705,
+            "adapter_s": 0.095140601
+          },
+          {
+            "worker": 5,
+            "native_s": 0.09436137229204178,
+            "adapter_s": 0.094856223
+          },
+          {
+            "worker": 6,
+            "native_s": 0.10832095984369516,
+            "adapter_s": 0.108808181
+          },
+          {
+            "worker": 7,
+            "native_s": 0.07946221716701984,
+            "adapter_s": 0.080055516
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.09357229340821505,
+            0.09601383563131094,
+            0.11007054895162582,
+            0.09447176288813353,
+            0.09464395977556705,
+            0.09436137229204178,
+            0.10832095984369516,
+            0.07946221716701984
+          ],
+          "min": 0.07946221716701984,
+          "median": 0.09455786133185029,
+          "max": 0.11007054895162582
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.094113566,
+            0.096498805,
+            0.110605299,
+            0.094949221,
+            0.095140601,
+            0.094856223,
+            0.108808181,
+            0.080055516
+          ],
+          "min": 0.080055516,
+          "median": 0.09504491100000001,
+          "max": 0.110605299
+        },
+        "earliest_begin_to_latest_end_s": 0.140025599
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "a2d6add0d716d22062fe0ab3e75486dab318fd2bb0fd4a2e27c65486e2fac57d",
+      "raw_exit_sha256": "a9111c652d826b7448bd021de77bbe58e2e835c4ddbc72f97ab73e468015594b",
+      "stage": "qualification",
+      "job_index": 4,
+      "first_ready_s": 7.973721483,
+      "first_trained_s": 8.661896228
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 1,
+      "allocation_block": 2,
+      "start_ns": 6667321890744971,
+      "returned_wait_ns": 6667352442751778,
+      "wall_s": 30.552006807,
+      "window_s": 11.058144369,
+      "before_window_s": 16.243916767,
+      "after_window_s": 3.249945671,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08166081737726927,
+            "adapter_s": 0.082205419
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08166081737726927
+          ],
+          "min": 0.08166081737726927,
+          "median": 0.08166081737726927,
+          "max": 0.08166081737726927
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.082205419
+          ],
+          "min": 0.082205419,
+          "median": 0.082205419,
+          "max": 0.082205419
+        },
+        "earliest_begin_to_latest_end_s": 0.082205419
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "92d147ac5ee8695e1f96f2d68d722dc759d9aa581ea392e2add8cf560dedef5f",
+      "raw_exit_sha256": "ad69bdb97c7cd408141f92570bfb6d77a7a2c8899df15aad6561d570f0b86d0f",
+      "stage": "qualification",
+      "job_index": 1,
+      "first_ready_s": 7.992212844,
+      "first_trained_s": 8.629134997
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 2,
+      "allocation_block": 2,
+      "start_ns": 6667352566744035,
+      "returned_wait_ns": 6667366912806356,
+      "wall_s": 14.346062321,
+      "window_s": 2.537456823,
+      "before_window_s": 8.727999654,
+      "after_window_s": 3.080605844,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.0894005224108696,
+            "adapter_s": 0.089891946
+          },
+          {
+            "worker": 1,
+            "native_s": 0.08822454512119293,
+            "adapter_s": 0.088746367
+          },
+          {
+            "worker": 2,
+            "native_s": 0.08904613368213177,
+            "adapter_s": 0.089520895
+          },
+          {
+            "worker": 3,
+            "native_s": 0.08416588138788939,
+            "adapter_s": 0.084714241
+          },
+          {
+            "worker": 4,
+            "native_s": 0.08843008242547512,
+            "adapter_s": 0.089041047
+          },
+          {
+            "worker": 5,
+            "native_s": 0.08827940002083778,
+            "adapter_s": 0.088777167
+          },
+          {
+            "worker": 6,
+            "native_s": 0.10326148569583893,
+            "adapter_s": 0.103985942
+          },
+          {
+            "worker": 7,
+            "native_s": 0.08108962047845125,
+            "adapter_s": 0.081733128
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.0894005224108696,
+            0.08822454512119293,
+            0.08904613368213177,
+            0.08416588138788939,
+            0.08843008242547512,
+            0.08827940002083778,
+            0.10326148569583893,
+            0.08108962047845125
+          ],
+          "min": 0.08108962047845125,
+          "median": 0.08835474122315645,
+          "max": 0.10326148569583893
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.089891946,
+            0.088746367,
+            0.089520895,
+            0.084714241,
+            0.089041047,
+            0.088777167,
+            0.103985942,
+            0.081733128
+          ],
+          "min": 0.081733128,
+          "median": 0.088909107,
+          "max": 0.103985942
+        },
+        "earliest_begin_to_latest_end_s": 0.142497893
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "9c5afe3a6cfc433cfff10c3d611fff768073acd049d81acb8ace2f60ab962a40",
+      "raw_exit_sha256": "b5448280e970d80164693181076f9f2086893a63a4fbaad6c9edc65104175923",
+      "stage": "qualification",
+      "job_index": 2,
+      "first_ready_s": 8.040476471,
+      "first_trained_s": 8.66349575
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 3,
+      "allocation_block": 2,
+      "start_ns": 6667367035478044,
+      "returned_wait_ns": 6667382630265599,
+      "wall_s": 15.594787555,
+      "window_s": 2.642525788,
+      "before_window_s": 9.743414624,
+      "after_window_s": 3.208847143,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "d51091ad32758ca79a68d878e96d6a77fa7ae8d7d43711ee178c05c8efa4429c",
+      "raw_exit_sha256": "90e92c1aff54a1bf294e78996e2d8b8d80aa0ce52f7eaac1bd89ad198fa1f45c",
+      "stage": "qualification",
+      "job_index": 3,
+      "first_ready_s": 9.033322724,
+      "first_trained_s": 9.663322127
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 4,
+      "allocation_block": 2,
+      "start_ns": 6667382753890608,
+      "returned_wait_ns": 6667415918868665,
+      "wall_s": 33.164978057,
+      "window_s": 12.594906391,
+      "before_window_s": 17.451917163,
+      "after_window_s": 3.118154503,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "21c1b8daf579020e26745b7ee076e3485f2dc2cffa398bb1108951984a5ec9d0",
+      "raw_exit_sha256": "65c99c8f707bc768e4e43aec71138ad32c91e8d822fca0d8ea01aa8bbbe966ac",
+      "stage": "qualification",
+      "job_index": 4,
+      "first_ready_s": 8.1077556,
+      "first_trained_s": 8.829355616
+    },
+    {
+      "arm": "mixed",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 1,
+      "allocation_block": 3,
+      "start_ns": 6668531722420078,
+      "returned_wait_ns": 6668546060323083,
+      "wall_s": 14.337903005,
+      "window_s": 2.301625479,
+      "before_window_s": 9.089639048,
+      "after_window_s": 2.946638478,
+      "lookup_bytes": 4198935424,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.08360414672642946,
+            "adapter_s": 0.084114608
+          },
+          {
+            "worker": 1,
+            "native_s": 0.08656904939562082,
+            "adapter_s": 0.087068753
+          },
+          {
+            "worker": 2,
+            "native_s": 0.0817060312256217,
+            "adapter_s": 0.082294363
+          },
+          {
+            "worker": 3,
+            "native_s": 0.08642812073230743,
+            "adapter_s": 0.086939792
+          },
+          {
+            "worker": 4,
+            "native_s": 0.08414917625486851,
+            "adapter_s": 0.084639568
+          },
+          {
+            "worker": 5,
+            "native_s": 0.08644308056682348,
+            "adapter_s": 0.08700902
+          },
+          {
+            "worker": 6,
+            "native_s": 0.08697851281613111,
+            "adapter_s": 0.087474142
+          },
+          {
+            "worker": 7,
+            "native_s": 0.08578264992684126,
+            "adapter_s": 0.086272229
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.08360414672642946,
+            0.08656904939562082,
+            0.0817060312256217,
+            0.08642812073230743,
+            0.08414917625486851,
+            0.08644308056682348,
+            0.08697851281613111,
+            0.08578264992684126
+          ],
+          "min": 0.0817060312256217,
+          "median": 0.08610538532957435,
+          "max": 0.08697851281613111
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.084114608,
+            0.087068753,
+            0.082294363,
+            0.086939792,
+            0.084639568,
+            0.08700902,
+            0.087474142,
+            0.086272229
+          ],
+          "min": 0.082294363,
+          "median": 0.0866060105,
+          "max": 0.087474142
+        },
+        "earliest_begin_to_latest_end_s": 0.188641569
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "6bd9ff6e8ac493894dbe8f33ff9b9777375b6fb9811acb8928df16d6cb99c926",
+      "raw_exit_sha256": "8b408f35cb9255482b617b220803d4ba291a5bf63ae445fc2e2ad569ffdfe118",
+      "stage": "qualification",
+      "job_index": 1,
+      "first_ready_s": 8.384941232,
+      "first_trained_s": 9.04011229
+    },
+    {
+      "arm": "compiled",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 2,
+      "allocation_block": 3,
+      "start_ns": 6668546180571468,
+      "returned_wait_ns": 6668581641844316,
+      "wall_s": 35.461272848,
+      "window_s": 12.791565926,
+      "before_window_s": 19.356086868,
+      "after_window_s": 3.313620054,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "e7ad84cf4f57511975c4fa9a548dc5917ef995a47350d3574d4f201c5cd3b51a",
+      "raw_exit_sha256": "9f6158862ab79f76d5cccca1d6023927b4ef6ed27e4ac39c7cb5ba2b7f472c5a",
+      "stage": "qualification",
+      "job_index": 2,
+      "first_ready_s": 9.245746126,
+      "first_trained_s": 9.876294111
+    },
+    {
+      "arm": "mixed",
+      "workers": 1,
+      "horizon": "short320",
+      "position": 3,
+      "allocation_block": 3,
+      "start_ns": 6668581759743437,
+      "returned_wait_ns": 6668612162741943,
+      "wall_s": 30.402998506,
+      "window_s": 11.312808664,
+      "before_window_s": 16.057968677,
+      "after_window_s": 3.032221165,
+      "lookup_bytes": 524866928,
+      "native_initialization": {
+        "by_worker": [
+          {
+            "worker": 0,
+            "native_s": 0.07955849636346102,
+            "adapter_s": 0.080081364
+          }
+        ],
+        "allocation_call_s": {
+          "values": [
+            0.07955849636346102
+          ],
+          "min": 0.07955849636346102,
+          "median": 0.07955849636346102,
+          "max": 0.07955849636346102
+        },
+        "adapter_constructor_s": {
+          "values": [
+            0.080081364
+          ],
+          "min": 0.080081364,
+          "median": 0.080081364,
+          "max": 0.080081364
+        },
+        "earliest_begin_to_latest_end_s": 0.080081364
+      },
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 608,
+      "unconsumed_prefetch": 32,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "fafc031145214ce44c7948af378b7cd966c6d996fcee151f03f8b3beb42f7f43",
+      "raw_exit_sha256": "b8800f3673acfd9980c396fa3baaef8755dc3c1b55c0495551a3b16ed50115d4",
+      "stage": "qualification",
+      "job_index": 3,
+      "first_ready_s": 7.759536667,
+      "first_trained_s": 8.395782031
+    },
+    {
+      "arm": "compiled",
+      "workers": 8,
+      "horizon": "short320",
+      "position": 4,
+      "allocation_block": 3,
+      "start_ns": 6668612282519257,
+      "returned_wait_ns": 6668627216089308,
+      "wall_s": 14.933570051,
+      "window_s": 2.661181179,
+      "before_window_s": 9.179035948,
+      "after_window_s": 3.093352924,
+      "lookup_bytes": 0,
+      "native_initialization": null,
+      "consumed": 576,
+      "measured": 320,
+      "completed_extractions": 832,
+      "unconsumed_prefetch": 256,
+      "digest": "e518590d21475a4561a6d7947a200c29fda852e84e58c5cf24c4dd3a0a6f59c0",
+      "initial_model": "f88254079fe6c152b4c0153c857a63516348353d578f918622e7f6719559618e",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "raw_report_sha256": "56c94ffa5d10bbf9ff8a2c50e96e8ccedb55fabf2d7d9412b74d753615357b07",
+      "raw_exit_sha256": "381d39546723b0e98101cbba7195708d3a9ec7328d1be2c4f520ac228da15e27",
+      "stage": "qualification",
+      "job_index": 4,
+      "first_ready_s": 8.51099781,
+      "first_trained_s": 9.129407631
+    }
+  ],
+  "cells": {
+    "short320": {
+      "w1": {
+        "compiled": {
+          "wall_s": {
+            "values": [
+              33.657262286,
+              33.65828172,
+              33.513589727
+            ],
+            "min": 33.513589727,
+            "median": 33.657262286,
+            "max": 33.65828172
+          },
+          "window_s": {
+            "values": [
+              12.941183341,
+              12.716642938,
+              12.64611895
+            ],
+            "min": 12.64611895,
+            "median": 12.716642938,
+            "max": 12.941183341
+          },
+          "before_window_s": {
+            "values": [
+              17.587522952,
+              17.768334204,
+              17.698284287
+            ],
+            "min": 17.587522952,
+            "median": 17.698284287,
+            "max": 17.768334204
+          },
+          "after_window_s": {
+            "values": [
+              3.128555993,
+              3.173304578,
+              3.16918649
+            ],
+            "min": 3.128555993,
+            "median": 3.16918649,
+            "max": 3.173304578
+          },
+          "first_ready_s": {
+            "values": [
+              8.178119803,
+              8.221957391,
+              8.308687217
+            ],
+            "min": 8.178119803,
+            "median": 8.221957391,
+            "max": 8.308687217
+          },
+          "first_trained_s": {
+            "values": [
+              8.820054002,
+              8.949551117,
+              8.922661703
+            ],
+            "min": 8.820054002,
+            "median": 8.922661703,
+            "max": 8.949551117
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              32,
+              32,
+              32
+            ],
+            "min": 32,
+            "median": 32,
+            "max": 32
+          },
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        },
+        "mixed": {
+          "wall_s": {
+            "values": [
+              30.151604413,
+              30.202301335,
+              31.414730898
+            ],
+            "min": 30.151604413,
+            "median": 30.202301335,
+            "max": 31.414730898
+          },
+          "window_s": {
+            "values": [
+              11.1261592,
+              11.062980489,
+              11.763155402
+            ],
+            "min": 11.062980489,
+            "median": 11.1261592,
+            "max": 11.763155402
+          },
+          "before_window_s": {
+            "values": [
+              16.025656319,
+              16.169800587,
+              16.602186825
+            ],
+            "min": 16.025656319,
+            "median": 16.169800587,
+            "max": 16.602186825
+          },
+          "after_window_s": {
+            "values": [
+              2.999788894,
+              2.969520259,
+              3.049388671
+            ],
+            "min": 2.969520259,
+            "median": 2.999788894,
+            "max": 3.049388671
+          },
+          "first_ready_s": {
+            "values": [
+              7.770988399,
+              7.927090371,
+              7.852692387
+            ],
+            "min": 7.770988399,
+            "median": 7.852692387,
+            "max": 7.927090371
+          },
+          "first_trained_s": {
+            "values": [
+              8.375964276,
+              8.548182211,
+              8.48061456
+            ],
+            "min": 8.375964276,
+            "median": 8.48061456,
+            "max": 8.548182211
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              32,
+              32,
+              32
+            ],
+            "min": 32,
+            "median": 32,
+            "max": 32
+          },
+          "positions": [
+            4,
+            2,
+            1
+          ]
+        },
+        "compiled_over_mixed": {
+          "wall_s": {
+            "values": [
+              1.1162677058567576,
+              1.1144277168374261,
+              1.0668112942241892
+            ],
+            "min": 1.0668112942241892,
+            "median": 1.1144277168374261,
+            "max": 1.1162677058567576
+          },
+          "window_s": {
+            "values": [
+              1.163131239484691,
+              1.149477118814794,
+              1.0750617940361373
+            ],
+            "min": 1.0750617940361373,
+            "median": 1.149477118814794,
+            "max": 1.163131239484691
+          }
+        }
+      },
+      "w8": {
+        "compiled": {
+          "wall_s": {
+            "values": [
+              15.133206769,
+              14.928200801,
+              15.486767423
+            ],
+            "min": 14.928200801,
+            "median": 15.133206769,
+            "max": 15.486767423
+          },
+          "window_s": {
+            "values": [
+              2.981008626,
+              2.653685308,
+              2.899155748
+            ],
+            "min": 2.653685308,
+            "median": 2.899155748,
+            "max": 2.981008626
+          },
+          "before_window_s": {
+            "values": [
+              9.039851559,
+              9.160809748,
+              9.244797628
+            ],
+            "min": 9.039851559,
+            "median": 9.160809748,
+            "max": 9.244797628
+          },
+          "after_window_s": {
+            "values": [
+              3.112346584,
+              3.113705745,
+              3.342814047
+            ],
+            "min": 3.112346584,
+            "median": 3.113705745,
+            "max": 3.342814047
+          },
+          "first_ready_s": {
+            "values": [
+              8.237161527,
+              8.475022814,
+              8.575301486
+            ],
+            "min": 8.237161527,
+            "median": 8.475022814,
+            "max": 8.575301486
+          },
+          "first_trained_s": {
+            "values": [
+              8.898426549,
+              9.109649324,
+              9.193777379
+            ],
+            "min": 8.898426549,
+            "median": 9.109649324,
+            "max": 9.193777379
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              256,
+              256,
+              256
+            ],
+            "min": 256,
+            "median": 256,
+            "max": 256
+          },
+          "positions": [
+            2,
+            1,
+            3
+          ]
+        },
+        "mixed": {
+          "wall_s": {
+            "values": [
+              13.981708759,
+              14.032515184,
+              14.485087561
+            ],
+            "min": 13.981708759,
+            "median": 14.032515184,
+            "max": 14.485087561
+          },
+          "window_s": {
+            "values": [
+              2.314411379,
+              2.352791273,
+              2.389420054
+            ],
+            "min": 2.314411379,
+            "median": 2.352791273,
+            "max": 2.389420054
+          },
+          "before_window_s": {
+            "values": [
+              8.764192747,
+              8.7419634,
+              9.041955159
+            ],
+            "min": 8.7419634,
+            "median": 8.764192747,
+            "max": 9.041955159
+          },
+          "after_window_s": {
+            "values": [
+              2.903104633,
+              2.937760511,
+              3.053712348
+            ],
+            "min": 2.903104633,
+            "median": 2.937760511,
+            "max": 3.053712348
+          },
+          "first_ready_s": {
+            "values": [
+              8.013179714,
+              7.94682577,
+              8.333798886
+            ],
+            "min": 7.94682577,
+            "median": 8.013179714,
+            "max": 8.333798886
+          },
+          "first_trained_s": {
+            "values": [
+              8.714043616,
+              8.68186477,
+              8.987192055
+            ],
+            "min": 8.68186477,
+            "median": 8.714043616,
+            "max": 8.987192055
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              256,
+              256,
+              256
+            ],
+            "min": 256,
+            "median": 256,
+            "max": 256
+          },
+          "positions": [
+            3,
+            4,
+            2
+          ]
+        },
+        "compiled_over_mixed": {
+          "wall_s": {
+            "values": [
+              1.082357459295437,
+              1.063829299684013,
+              1.0691524892605375
+            ],
+            "min": 1.063829299684013,
+            "median": 1.0691524892605375,
+            "max": 1.082357459295437
+          },
+          "window_s": {
+            "values": [
+              1.2880202080962893,
+              1.127888112495562,
+              1.2133302987671335
+            ],
+            "min": 1.127888112495562,
+            "median": 1.2133302987671335,
+            "max": 1.2880202080962893
+          }
+        }
+      },
+      "w8_over_w1": {
+        "compiled": {
+          "wall_s": {
+            "values": [
+              0.44962678902421527,
+              0.4435223676950078,
+              0.4621041061000752
+            ],
+            "min": 0.4435223676950078,
+            "median": 0.44962678902421527,
+            "max": 0.4621041061000752
+          },
+          "window_s": {
+            "values": [
+              0.23035054426248855,
+              0.20867813313136527,
+              0.22925260781292905
+            ],
+            "min": 0.20867813313136527,
+            "median": 0.22925260781292905,
+            "max": 0.23035054426248855
+          }
+        },
+        "mixed": {
+          "wall_s": {
+            "values": [
+              0.46371359107416926,
+              0.4646174153536568,
+              0.46109220569265436
+            ],
+            "min": 0.46109220569265436,
+            "median": 0.46371359107416926,
+            "max": 0.4646174153536568
+          },
+          "window_s": {
+            "values": [
+              0.20801530316050124,
+              0.21267245977152333,
+              0.20312747492851663
+            ],
+            "min": 0.20312747492851663,
+            "median": 0.20801530316050124,
+            "max": 0.21267245977152333
+          }
+        }
+      },
+      "interaction_ratio": {
+        "wall_s": {
+          "values": [
+            0.9696217615331855,
+            0.9545969501754644,
+            1.0021945727881059
+          ],
+          "min": 0.9545969501754644,
+          "median": 0.9696217615331855,
+          "max": 1.0021945727881059
+        },
+        "window_s": {
+          "values": [
+            1.1073730670899429,
+            0.9812184114273695,
+            1.1286144717429596
+          ],
+          "min": 0.9812184114273695,
+          "median": 1.1073730670899429,
+          "max": 1.1286144717429596
+        }
+      }
+    },
+    "long6400": {
+      "w1": {
+        "compiled": {
+          "wall_s": {
+            "values": [
+              278.604637616,
+              277.878416245,
+              277.203401772
+            ],
+            "min": 277.203401772,
+            "median": 277.878416245,
+            "max": 278.604637616
+          },
+          "window_s": {
+            "values": [
+              258.03289293,
+              256.672255148,
+              256.219342438
+            ],
+            "min": 256.219342438,
+            "median": 256.672255148,
+            "max": 258.03289293
+          },
+          "before_window_s": {
+            "values": [
+              17.277352038,
+              17.920981182,
+              17.480254375
+            ],
+            "min": 17.277352038,
+            "median": 17.480254375,
+            "max": 17.920981182
+          },
+          "after_window_s": {
+            "values": [
+              3.294392648,
+              3.285179915,
+              3.503804959
+            ],
+            "min": 3.285179915,
+            "median": 3.294392648,
+            "max": 3.503804959
+          },
+          "first_ready_s": {
+            "values": [
+              7.986475221,
+              8.406581207,
+              8.054946943
+            ],
+            "min": 7.986475221,
+            "median": 8.054946943,
+            "max": 8.406581207
+          },
+          "first_trained_s": {
+            "values": [
+              8.589214175,
+              9.060204747,
+              8.667787067
+            ],
+            "min": 8.589214175,
+            "median": 8.667787067,
+            "max": 9.060204747
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              32,
+              32,
+              32
+            ],
+            "min": 32,
+            "median": 32,
+            "max": 32
+          },
+          "positions": [
+            4,
+            2,
+            1
+          ]
+        },
+        "mixed": {
+          "wall_s": {
+            "values": [
+              244.185925873,
+              245.785783893,
+              245.839021331
+            ],
+            "min": 244.185925873,
+            "median": 245.785783893,
+            "max": 245.839021331
+          },
+          "window_s": {
+            "values": [
+              225.059652761,
+              226.521278797,
+              226.456232056
+            ],
+            "min": 225.059652761,
+            "median": 226.456232056,
+            "max": 226.521278797
+          },
+          "before_window_s": {
+            "values": [
+              15.952955331,
+              16.123467931,
+              16.217600944
+            ],
+            "min": 15.952955331,
+            "median": 16.123467931,
+            "max": 16.217600944
+          },
+          "after_window_s": {
+            "values": [
+              3.173317781,
+              3.141037165,
+              3.165188331
+            ],
+            "min": 3.141037165,
+            "median": 3.165188331,
+            "max": 3.173317781
+          },
+          "first_ready_s": {
+            "values": [
+              7.766870717,
+              7.862819476,
+              7.731667225
+            ],
+            "min": 7.731667225,
+            "median": 7.766870717,
+            "max": 7.862819476
+          },
+          "first_trained_s": {
+            "values": [
+              8.392945312,
+              8.491731603,
+              8.349580144
+            ],
+            "min": 8.349580144,
+            "median": 8.392945312,
+            "max": 8.491731603
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              32,
+              32,
+              32
+            ],
+            "min": 32,
+            "median": 32,
+            "max": 32
+          },
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        },
+        "compiled_over_mixed": {
+          "wall_s": {
+            "values": [
+              1.140952889155868,
+              1.130571556432943,
+              1.1275809685183
+            ],
+            "min": 1.1275809685183,
+            "median": 1.130571556432943,
+            "max": 1.140952889155868
+          },
+          "window_s": {
+            "values": [
+              1.1465088911516967,
+              1.1331043887405392,
+              1.1314298578218855
+            ],
+            "min": 1.1314298578218855,
+            "median": 1.1331043887405392,
+            "max": 1.1465088911516967
+          }
+        }
+      },
+      "w8": {
+        "compiled": {
+          "wall_s": {
+            "values": [
+              49.436758441,
+              49.727066102,
+              50.432507699
+            ],
+            "min": 49.436758441,
+            "median": 49.727066102,
+            "max": 50.432507699
+          },
+          "window_s": {
+            "values": [
+              36.650180557,
+              36.640180198,
+              36.919106742
+            ],
+            "min": 36.640180198,
+            "median": 36.650180557,
+            "max": 36.919106742
+          },
+          "before_window_s": {
+            "values": [
+              9.112509149,
+              9.380450427,
+              9.439950004
+            ],
+            "min": 9.112509149,
+            "median": 9.380450427,
+            "max": 9.439950004
+          },
+          "after_window_s": {
+            "values": [
+              3.674068735,
+              3.706435477,
+              4.073450953
+            ],
+            "min": 3.674068735,
+            "median": 3.706435477,
+            "max": 4.073450953
+          },
+          "first_ready_s": {
+            "values": [
+              8.452256087,
+              8.696841432,
+              8.735167262
+            ],
+            "min": 8.452256087,
+            "median": 8.696841432,
+            "max": 8.735167262
+          },
+          "first_trained_s": {
+            "values": [
+              9.064061092,
+              9.314850993,
+              9.387211026
+            ],
+            "min": 9.064061092,
+            "median": 9.314850993,
+            "max": 9.387211026
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              256,
+              256,
+              256
+            ],
+            "min": 256,
+            "median": 256,
+            "max": 256
+          },
+          "positions": [
+            3,
+            4,
+            2
+          ]
+        },
+        "mixed": {
+          "wall_s": {
+            "values": [
+              45.414887145,
+              45.261896718,
+              44.975472849
+            ],
+            "min": 44.975472849,
+            "median": 45.261896718,
+            "max": 45.414887145
+          },
+          "window_s": {
+            "values": [
+              33.240961496,
+              33.067264996,
+              32.97158274
+            ],
+            "min": 32.97158274,
+            "median": 33.067264996,
+            "max": 33.240961496
+          },
+          "before_window_s": {
+            "values": [
+              8.666903998,
+              8.889704944,
+              8.506095848
+            ],
+            "min": 8.506095848,
+            "median": 8.666903998,
+            "max": 8.889704944
+          },
+          "after_window_s": {
+            "values": [
+              3.507021651,
+              3.304926778,
+              3.497794261
+            ],
+            "min": 3.304926778,
+            "median": 3.497794261,
+            "max": 3.507021651
+          },
+          "first_ready_s": {
+            "values": [
+              7.989244919,
+              8.195860713,
+              7.826472943
+            ],
+            "min": 7.826472943,
+            "median": 7.989244919,
+            "max": 8.195860713
+          },
+          "first_trained_s": {
+            "values": [
+              8.61851616,
+              8.840570488,
+              8.456467422
+            ],
+            "min": 8.456467422,
+            "median": 8.61851616,
+            "max": 8.840570488
+          },
+          "unconsumed_prefetch": {
+            "values": [
+              256,
+              256,
+              256
+            ],
+            "min": 256,
+            "median": 256,
+            "max": 256
+          },
+          "positions": [
+            2,
+            1,
+            3
+          ]
+        },
+        "compiled_over_mixed": {
+          "wall_s": {
+            "values": [
+              1.0885584342235406,
+              1.0986518397984915,
+              1.121333573708527
+            ],
+            "min": 1.0885584342235406,
+            "median": 1.0986518397984915,
+            "max": 1.121333573708527
+          },
+          "window_s": {
+            "values": [
+              1.1025607836707805,
+              1.1080499159042094,
+              1.1197250381678219
+            ],
+            "min": 1.1025607836707805,
+            "median": 1.1080499159042094,
+            "max": 1.1197250381678219
+          }
+        }
+      },
+      "w8_over_w1": {
+        "compiled": {
+          "wall_s": {
+            "values": [
+              0.17744413324927688,
+              0.17895260371052574,
+              0.18193322079243737
+            ],
+            "min": 0.17744413324927688,
+            "median": 0.17895260371052574,
+            "max": 0.18193322079243737
+          },
+          "window_s": {
+            "values": [
+              0.14203685483983075,
+              0.1427508406659414,
+              0.14409180193307883
+            ],
+            "min": 0.14203685483983075,
+            "median": 0.1427508406659414,
+            "max": 0.14409180193307883
+          }
+        },
+        "mixed": {
+          "wall_s": {
+            "values": [
+              0.18598486781183318,
+              0.18415180894963495,
+              0.1829468430418318
+            ],
+            "min": 0.1829468430418318,
+            "median": 0.18415180894963495,
+            "max": 0.18598486781183318
+          },
+          "window_s": {
+            "values": [
+              0.1476984483367169,
+              0.14597862581216337,
+              0.1455980364976068
+            ],
+            "min": 0.1455980364976068,
+            "median": 0.14597862581216337,
+            "max": 0.1476984483367169
+          }
+        }
+      },
+      "interaction_ratio": {
+        "wall_s": {
+          "values": [
+            0.9540783362483166,
+            0.9717667435972286,
+            0.9944594712182998
+          ],
+          "min": 0.9540783362483166,
+          "median": 0.9717667435972286,
+          "max": 0.9944594712182998
+        },
+        "window_s": {
+          "values": [
+            0.9616678877764574,
+            0.9778886454899551,
+            0.9896548428759017
+          ],
+          "min": 0.9616678877764574,
+          "median": 0.9778886454899551,
+          "max": 0.9896548428759017
+        }
+      }
+    }
+  },
+  "order": {
+    "short320": {
+      "w1_first_in_pair": {
+        "compiled": 1,
+        "mixed": 2
+      },
+      "w8_first_in_pair": {
+        "compiled": 2,
+        "mixed": 1
+      }
+    },
+    "long6400": {
+      "w1_first_in_pair": {
+        "mixed": 1,
+        "compiled": 2
+      },
+      "w8_first_in_pair": {
+        "mixed": 2,
+        "compiled": 1
+      }
+    }
+  },
+  "aggregation": "Paired per allocation. All ratios divide elapsed times. C/M > 1 favors mixed. W8/W1 < 1 favors eight workers. Interaction = (C/M at W8)/(C/M at W1). Descriptive medians and ranges only.",
+  "limits": "Per-worker native allocator and adapter durations overlap across processes; their span is elapsed from first adapter start to last finish. Logical lookup bytes are not measured RSS/PSS. Worker count changes lookups, prefetch concurrency and effective CPU parallelism. Three blocks leave residual order imbalance; positions are recorded. Independent monotonic epochs are never subtracted."
+}

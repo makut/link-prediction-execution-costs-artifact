@@ -1,0 +1,14 @@
+{
+  "auditor_sha256": "95f31d69af2cbda84e34325c37750a05a8ec1aa7076e49048e422bf7e7dc9966",
+  "blocks": [
+    1,
+    2,
+    3
+  ],
+  "experiment": "e28",
+  "publication": "local stage only",
+  "qualification_count": 12,
+  "schema": 1,
+  "status": "PASS_COMPLETE_24",
+  "timed_count": 24
+}

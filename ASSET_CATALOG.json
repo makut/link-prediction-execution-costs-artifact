@@ -1,8 +1,17 @@
 {
-  "version": "0.9.0",
-  "base_release": "v0.8.0",
-  "base_catalog": "https://github.com/makut/link-prediction-execution-costs-artifact/blob/v0.8.0/ASSET_CATALOG.json",
+  "version": "0.10.0",
+  "base_release": "v0.9.0",
+  "base_catalog": "https://github.com/makut/link-prediction-execution-costs-artifact/blob/v0.9.0/ASSET_CATALOG.json",
   "files": [
+    {
+      "release_filename": "e28_worker_lifetime_v0.10.0.tgz",
+      "bytes": 1745343,
+      "sha256": "c68a1984d69cc3a22d43fbebdff1cc34e606ca479ee78ab8310162311fa2ce88",
+      "download_url": "https://github.com/makut/link-prediction-execution-costs-artifact/releases/download/v0.10.0/e28_worker_lifetime_v0.10.0.tgz",
+      "release_tag": "v0.10.0",
+      "role": "E28 full-Friendster worker-count lifetime control: source, all 24 timed and 12 qualification applications, all worker receipts, pinned E27 dependency and standard-library offline verifier.",
+      "extension_manifest_sha256": "6eb0285cb036f5e6edb58cfe2c6ed6a3722468d6027bbb619cc99f3da6d17bf1"
+    },
     {
       "release_filename": "e27_mixed_native_v0.9.0.tgz",
       "bytes": 1291189,
@@ -68,9 +77,10 @@
       "bytes_reused_unchanged": true
     }
   ],
-  "source_archive_sha256": "08f2d1f3a8251f23233c0106357b809a4a5da401a29ca49a3dee29845409bae0",
-  "source_archive_scope": "Incremental E27 code and recorded results; the complete base through E26 is the v0.8.0 asset.",
-  "base_archive_sha256": "92bab6a91a2523eb6f5e1d35485ea0634a2234d601cbb93620462b65be9a716e",
+  "source_archive_sha256": "c68a1984d69cc3a22d43fbebdff1cc34e606ca479ee78ab8310162311fa2ce88",
+  "source_archive_scope": "Incremental E28 source and complete recorded observations; includes the exact small E27 v0.9.0 dependency for offline verification. Older base and companion files keep their existing bytes and download URLs.",
+  "base_archive_sha256": "08f2d1f3a8251f23233c0106357b809a4a5da401a29ca49a3dee29845409bae0",
   "companion_assets_reuploaded": false,
-  "extension_manifest": "artifact/extensions/e27/MANIFEST.json"
+  "extension_manifest": "artifact/extensions/e28/MANIFEST.json",
+  "extension_manifest_sha256": "6eb0285cb036f5e6edb58cfe2c6ed6a3722468d6027bbb619cc99f3da6d17bf1"
 }

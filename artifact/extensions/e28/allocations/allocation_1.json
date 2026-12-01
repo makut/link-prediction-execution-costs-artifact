@@ -1,0 +1,12 @@
+{
+  "allocation": 1,
+  "cpu_model": "Model name:                      Intel(R) Xeon(R) Platinum 8480+",
+  "gpu": "NVIDIA H100 80GB HBM3, GPU-b81c040a-3238-51eb-8d0b-5891ca12e5d9, 81559 MiB",
+  "images": [
+    "public-image@sha256:2c0d776d47eb7d3b763f5a42c70d51bff2ba6b1f9cb1f01b4adbad76b658cbb1"
+  ],
+  "name": "allocation-name-3",
+  "node": "physical-node-1",
+  "start": "2026-12-01T12:26:51Z",
+  "uid": "f178d2e7-26c6-51aa-bb92-8161ae9abf8e"
+}
