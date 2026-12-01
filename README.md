@@ -16,22 +16,25 @@ cd link-prediction-execution-costs-artifact
 python3 -B verify.py
 ```
 
-From the checkout, `verify.py` recomputes the recorded E22–E28 checks with Python 3.10 or later and its standard library. These cover fixed-set CPU timings, training windows, the change in elapsed time when graph preparation is reused, direct execution on compact arrays, and the Friendster worker-count comparison. To check just Table 7, run `python3 -B verify.py --only E27 E28`. The checks run locally without network access, full graphs or a GPU. To open the exact version used by the paper, append `/tree/` and the commit printed in the artifact statement to this repository’s URL.
+From the checkout, `verify.py` recomputes the recorded E22–E28 checks with Python 3.10 or later and its standard library. These cover fixed-set CPU timings, training windows, the change in elapsed time when graph preparation is reused, direct execution on compact arrays, and the Friendster worker-count comparison. To check just Table 7, run `python3 -B verify.py --only E27 E28`. The checks run locally without network access, full graphs or a GPU. The artifact links in the paper open the exact commit used for the submission.
 
 ### Find a result in the paper
 
 | Paper item | What to look for | Files and instructions |
 |---|---|---|
-| Figure 1, Tables 1–2 | Design illustration, graph dimensions, execution environments | [Graph and split preparation](artifact/DATA_ACCESS.md) and [experimental metadata](artifact/metadata/) |
+| Figure 1, Tables 1–2 | Worked SEAL example, graph dimensions and execution environments | [Graph and split preparation](artifact/DATA_ACCESS.md) and [experimental metadata](artifact/metadata/) |
+| Figure 2 | Analytic first-hop example with disjoint degrees 1 and 999. A union cap of 200 retains the sole neighbor with probability 200/1,000. With a per-vertex budget of 150, all of at most 151 distinct proposals fit. | Equation (5) and Section 5.2 of the paper |
 | Table 3 | SEAL training windows under stock, local and compiled induction | [E23 recorded runs](artifact/extensions/e23/recorded/) |
-| Figure 2, Table 4, Figure 3 | Global lookup cost and fixed-set induction on the two graphs | [Systems checks and Friendster CPU audit](artifact/PUBLIC_COMMANDS.txt), [Citation2 timings](artifact/extensions/e22/recorded/), [matched-case analysis](artifact/extensions/e24/) |
+| Figure 3, Table 4, Figure 4 | Global lookup cost and fixed-set induction on the two graphs | [Systems checks and Friendster CPU audit](artifact/PUBLIC_COMMANDS.txt), [Citation2 timings](artifact/extensions/e22/recorded/), [matched-case analysis](artifact/extensions/e24/) |
 | Table 5 | PENCIL inference with identical model inputs | [PENCIL recorded checks](artifact/PUBLIC_COMMANDS.txt) and [fresh runs](artifact/reproduction/public_pencil_clean_v1/README.txt) |
-| Figure 4, Table 6 | Whole applications with fresh and reused native adjacency | [E26 instructions and raw measurements](artifact/extensions/e26/README.txt) |
+| Figure 5, Table 6 | Whole applications with fresh and reused native adjacency | [E26 instructions and raw measurements](artifact/extensions/e26/README.txt) |
 | Table 7A | Compiled, prepared native and direct compact implementations | [E27 CPU and application records](artifact/extensions/e27/results/) |
 | Table 7B | One versus eight workers on Friendster | [E28 application records](artifact/extensions/e28/results/) |
 | Table 8 | Process-tree memory under read-only sharing | [Systems evidence and verification commands](artifact/PUBLIC_COMMANDS.txt) |
-| Figure 5, Tables 9–11 | Per-query ranks, degree imbalance, structural controls and MRR | [Ranking and heuristic verification commands](artifact/PUBLIC_COMMANDS.txt) and the examples below |
+| Figure 6, Tables 9–11 | Per-query ranks, degree imbalance, structural controls and MRR | [Ranking and heuristic verification commands](artifact/PUBLIC_COMMANDS.txt) and the examples below |
 | Table 12 | Starting conditions for the applications | [Prepared adjacency](artifact/extensions/e26/) and [compact adjacency](artifact/extensions/e27/) |
+
+Earlier manifests label the four measured plots as Figures 2–5. They correspond to Figures 3–6 in the paper, in the same order.
 
 ### Recompute rankings from saved scores
 
