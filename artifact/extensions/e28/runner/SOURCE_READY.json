@@ -1,0 +1,12 @@
+{
+  "packet_manifest_sha256": "4d22203195b3c70f23086ad449722ca3b56d848a7f233f52af0a4c3176f26750",
+  "per_block_plan_sha256": {
+    "1": "9143bb92206f9d78686f09d71e9e8dcd2a85b61c68ee34f8671ab64aa534e142",
+    "2": "6e46f4e65f45bf1e89795d237e7c96f451ae8392df3e55846b2a615a798173e2",
+    "3": "02004e3b6b01426fd8c7a87d60f7220cbdc871d7b79385f3f823690590c28909"
+  },
+  "prospective_combined_plan_sha256": "79048fc7ec3fc59a30ff54766c10e8ae920e9e3bbc441faa28c5abb5a6980e6b",
+  "reference_replay": "v0.9.0 / e27/app/packet_final",
+  "runner_sha256": "e8a8887fd54d0d0c3eec7244ea8ad5e2114c750ce8b02b59706202ace9cbe70d",
+  "source_files": 55
+}
